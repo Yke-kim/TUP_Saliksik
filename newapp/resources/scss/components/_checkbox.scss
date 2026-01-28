@@ -1,0 +1,83 @@
+.expertise-title {
+    margin-bottom: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    text-align: left !important;
+    color: #333;
+    display: block; 
+}
+
+.expertise-list {
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start; 
+    gap: 10px; 
+    margin-bottom: 10px;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.custom-checkbox {
+    all: unset;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #999;
+    border-radius: 4px;
+    background-color: #fff;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.2s ease-in-out;
+
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+
+    &:hover {
+        border-color: var(--tup-red);
+    }
+
+    &:checked {
+        background-color: var(--tup-red);
+        border-color: var(--tup-red);
+    }
+
+    &:checked::after {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 6px;
+        width: 3px;
+        height: 8px;
+        border: solid white;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+    }
+}
+
+.checkbox-item span {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1;
+}
+
+@media (max-width: 510px) {
+    #proceed-check {
+        gap: 5px;
+    }
+
+    #proceed-checkbox {
+        width: 14px;
+        height: 14px;
+        transform: scale(0.9);
+    }
+
+    .proceed-check .span-proceed {
+        font-size: 13px;
+    }
+}

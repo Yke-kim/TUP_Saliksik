@@ -1,0 +1,301 @@
+.header-wrapper-logged,
+.header-wrapper-unlogged {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.shape1,
+.shape2,
+.whiteshape {
+    z-index: 1;
+}
+
+.TUP-name,
+#phil-time,
+.navbar {
+    z-index: 2;
+    position: relative;
+}
+
+.shape1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: #333333;
+    z-index: -1;
+}
+
+.shape2 {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50vw;
+    height: 80px;
+    background-color: var(--tup-red);
+    z-index: -1;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 7% 0);
+}
+
+.whiteshape {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #ffffff;
+    z-index: -1;
+}
+
+.TUP-name {
+    position: absolute;
+    top: 10px;
+    left: 38%;
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+    z-index: 1;
+    margin-left: -500px;
+    font-family: 'Poppins', sans-serif;
+    text-align: left;
+    transition: font-size 0.3s ease, margin-left 0.3s ease;
+}
+
+.for-phone-scale-text {
+    display:none
+}
+
+.TUP-subtext {
+    position: absolute;
+    top: 16px;
+    margin-left: 63%;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    z-index: 1;
+    line-height: 22.5px;
+    font-family: 'Poppins', sans-serif;
+    transition: font-size 0.3s ease;
+}
+
+#phil-time {
+    
+    margin-left: 8%;
+    color: white;
+    font-size: 14px;
+    z-index: 1;
+    font-family: 'Poppins', sans-serif;
+    transition: font-size 0.3s ease, margin-left 0.3s ease;
+}
+
+.logo {
+    width: 60px;
+    height: auto;
+    position: absolute;
+    margin-top: -25px;
+    margin-left: -13%;
+    transition: width 0.3s ease, margin-top 0.3s ease, margin-left 0.3s ease;
+}
+
+.URDS-logo {
+    width: 60px;
+    height: auto;
+    position: absolute;
+    margin-top: -25px;
+    margin-left: -12.5%;
+    transition: width 0.3s ease, margin-top 0.3s ease, margin-left 0.3s ease;
+
+    filter: 
+        drop-shadow(1px 0 0 white)
+        drop-shadow(-1px 0 0 white)
+        drop-shadow(0 1px 0 white)
+        drop-shadow(0 -.4px 0 white);
+}
+
+.Tup-Saliksik-logo {
+    width: 120px !important;
+    height: auto;
+    position: absolute;
+    margin-left: 8.2%;
+    top: 80px;
+    transition: width 0.3s ease, top 0.3s ease;
+}
+
+@media (max-width: 1600px) {
+    .TUP-subtext {
+        font-size: 15px !important;
+        margin-left: 63% !important;
+    }
+
+    .URDS-logo {
+        width: 50px;
+        margin-top: -20px;
+        margin-left: -15%;
+    }
+
+    .logo {
+        width: 55px !important;
+        height: auto;
+        position: absolute;
+        margin-left: -17%;
+        top: 20px;
+        transition: width 0.3s ease, top 0.3s ease;
+    }
+
+    .Tup-Saliksik-logo {
+        width: 100px !important;
+        top: 85px !important;
+        margin-left: 7.1%;
+    }
+
+    .TUP-name {
+        font-size: 15px !important;
+        margin-left: -350px !important;
+        top: 15px !important;
+    }
+    #phil-time {
+        font-size: 11px !important;
+        margin-left: 6.5% !important;
+        margin-top: 5px;
+    }
+}
+
+@media (max-width: 1199px) {
+    .shape2 {
+        display: none !important;
+    }
+
+    .TUP-name,
+    .phil-time {
+        display: none !important;
+    }
+
+    .shape1,
+    .whiteshape {
+        width: 100% !important;
+    }
+
+    .TUP-subtext{
+        margin-left: 30% !important;
+        font-size: 18px;
+    }
+    
+    .logo,
+    .TUP-Saliksik-logo {
+        width: 100px;
+        margin-left: 8%;
+    }
+}
+
+@media (max-width: 991px) {
+    .shape2 {
+        display: none !important;
+    }
+
+    .TUP-name,
+    .phil-time {
+        display: none !important;
+    }
+
+    .shape1,
+    .whiteshape {
+        width: 100% !important;
+    }
+
+    .TUP-subtext{
+        margin-left: 25% !important;
+        font-size: 18px;
+    }
+    
+    .logo,
+    .TUP-Saliksik-logo {
+        width: 100px;
+        margin-left: 8%;
+    }
+}
+
+@media (max-width: 899px) {
+    .shape2 {
+        display: none !important;
+    }
+
+    .TUP-name,
+    .phil-time {
+        display: none !important;
+    }
+
+    .shape1,
+    .whiteshape {
+        width: 100% !important;
+    }
+
+    .TUP-subtext{
+        margin-left: 20% !important;
+        font-size: 18px;
+    }
+    
+    .logo,
+    .TUP-Saliksik-logo {
+        width: 100px;
+        margin-left: 8%;
+    }
+}
+
+@media (max-width: 575px) {
+    .shape2 {
+        display: none !important;
+    }
+
+    .TUP-name,
+    .phil-time {
+        display: none !important;
+    }
+
+
+    .shape1,
+    .whiteshape {
+        width: 100% !important;
+    }
+
+    .TUP-subtext{
+        margin-left: 18% !important;
+        font-size: 14px !important;
+    }
+    
+    .logo,
+    .TUP-Saliksik-logo {
+        width: 100px;
+        margin-left: 8%;
+    }
+}
+
+@media (max-width: 480px) {
+    .shape2 {
+        display: none !important;
+    }
+
+    .TUP-name,
+    .phil-time {
+        display: none !important;
+    }
+
+    .shape1,
+    .whiteshape {
+        width: 100% !important;
+    }
+
+    .TUP-subtext{
+        margin-left: 10% !important;
+        font-size: 10px !important;
+        width: 90%;
+    }
+
+    .URDS-logo {
+        max-width: 40px !important;
+        margin-top: -13px;
+    }
+
+}

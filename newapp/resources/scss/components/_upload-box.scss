@@ -1,0 +1,89 @@
+// Reusable file upload component styles.
+.upload-box,
+#announcement-images-input,
+.proposal-file-box-input,
+.current-file-box {
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 18px 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+}
+
+#announcement-images-input,
+.proposal-file-box-input,
+.current-file-box {
+    width: 50%;
+    margin-left: 10px;
+    margin-right: auto;
+}
+
+
+.upload-box label,
+#announcement-images-input label,
+.proposal-file-box-input label {
+    all: unset;
+    display: block;
+    font-weight: 600;
+    color: #b3002d;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.file-upload-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 85.6%;
+    margin-left: 5.5%;
+}
+
+.upload-box input[type="file"],
+#announcement-images-input input[type="file"],
+.proposal-file-box-input input[type="file"] {
+    margin-top: 5px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#announcement-images-input input[type="file"],
+.proposal-file-box-input input[type="file"] {
+    margin: 10px;
+    width: 95%;
+}
+
+// Custom file upload button style
+input[type="file"]::-webkit-file-upload-button {
+    background: #b3002d;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+@media (max-width: 708px) {
+    .file-upload-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 92.5%;
+        margin-left: 12.5%;
+    }
+
+    .proposal-file-box-input {
+        margin-bottom: -30px;
+    }
+}

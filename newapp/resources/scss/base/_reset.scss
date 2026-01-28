@@ -1,0 +1,42 @@
+// For global styles, body, and basic resets.
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+    background-color: #efedf5;
+}
+
+main {
+    flex: 1;
+    padding: 0;
+    margin: 0;
+}
+
+.page-wrapper,
+.page-wrapper-panelist {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 96vh;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    &:hover, &:visited, &:active {
+        text-decoration: none;
+    }
+}
+
+// CARET RESET
+* {
+    caret-color: transparent;
+}
+
+input,
+textarea,
+[contenteditable="true"] {
+    caret-color: auto;
+}

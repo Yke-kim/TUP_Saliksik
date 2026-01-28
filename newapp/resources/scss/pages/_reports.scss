@@ -1,0 +1,546 @@
+$red: #c41f3b;
+$dark: #222;
+$muted: #888;
+$card-bg: #f5f5f5;
+$border: #e6e6e6;
+$shadow: 0 6px 18px rgba(15,23,42,0.06);
+
+main {
+  font-family: 'Poppins', sans-serif;
+}
+
+.proposal-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.proposal-label {
+    text-align: left;
+    margin-left: 1%;
+    margin-bottom: 5px;
+    font-size: 0.875rem; // text-sm
+    font-weight: 500;    // medium
+    color: #374151;      // gray-700
+}
+
+.proposal-row {
+    display: flex;
+    gap: 20px; 
+}
+
+.proposal-field {
+    flex: 1;
+}
+
+#generate-report-button {
+    background-color: #28a745 !important;
+    padding: 12.5px;
+}
+
+.generate-reports{
+    display: flex; 
+    align-items: center; 
+    gap: 15px;
+
+    .select-year {
+        display: flex; align-items: 
+        center; gap: 10px;
+    }
+}
+
+.rows-and-csv {
+    display: flex; 
+    align-items: center; 
+    padding-left: 10px;
+    padding-right: 10px;
+    justify-content: flex-end; 
+    border-radius: 10px;
+    margin-bottom: -15px;
+    
+    .table-controls {
+        margin-bottom: 0 !important; 
+        margin-right: 1.5rem;
+    }
+}
+
+$dropdown-bg: #ffffff;
+$dropdown-border: #d1d5db;
+$dropdown-text: #374151;
+$dropdown-hover-bg: #f0d0d0;
+$dropdown-focus-border: #f78b8b;
+$dropdown-focus-ring: rgba(238, 204, 204, 0.2);
+$dropdown-option-hover-bg: #f18181;
+
+@mixin custom-dropdown-styles {
+  appearance: none;
+  background-color: $dropdown-bg;
+  border: 1px solid $dropdown-border;
+  border-radius: 0.375rem;
+  padding: 0.5rem 2.5rem 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: $dropdown-text;
+  cursor: pointer;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+
+  &:hover {
+    background-color: $dropdown-hover-bg;
+    border-color: $dropdown-border;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: $dropdown-focus-border;
+    box-shadow: 0 0 0 3px $dropdown-focus-ring;
+  }
+}
+
+.rp-card.rp-selector .proposal-input {
+  @include custom-dropdown-styles;
+  width: auto;
+  min-width: 120px;
+}
+
+.rp-form-section .rows-per-page-select.form-select-sm {
+  @include custom-dropdown-styles;
+  padding-right: 2rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.rp-form-section .form-select {
+  @include custom-dropdown-styles;
+}
+
+select option {
+  padding: 0.5rem 0.75rem;
+  background-color: $dropdown-bg;
+  color: $dropdown-text;
+}
+
+select option:hover,
+select option:focus,
+select option:checked {
+    background-color: $dropdown-option-hover-bg !important;
+    color: $dropdown-text !important;
+}
+
+.proposal-input {
+    border: 1px solid #bec2c9;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin: auto;
+    width: 8rem;
+    font-size: 0.875rem;
+
+    &:focus {
+        border-color: #3b82f6;
+        outline: none;
+        box-shadow: 0 0 0 1px #3b82f6;
+    }
+}
+
+.chart-container {
+    width: 600px;     /* make chart smaller */
+    height: 400px;    /* adjust height */
+    margin: auto;     /* center it */
+    margin-bottom: 25px;
+}
+
+.chart-container canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.chart-container-circle {
+    width: 400px;     /* make chart smaller */
+    height: 400px;    /* adjust height */
+    margin: auto;     /* center it */
+    margin-bottom: 20px;
+}
+
+.chart-container-circle canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.researchersReport {
+    width: 100%;
+    height: auto;
+}
+
+.rp-page-container {
+  padding: 18px 210px 60px;
+  box-sizing: content-box;
+  margin-top: 25px;
+
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+      margin-top: 15px;
+      border-radius: 12px;
+  }
+
+  /* Force table to generate overflow if needed */
+  .table-responsive table {
+      width: max-content;  /* makes table expand based on content */
+      min-width: 100%;     /* keeps table full width normally */
+  }
+
+
+
+
+
+
+
+  .rp-main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .rp-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    padding: 2rem;
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    border: 1px solid $border;
+    transition: all 0.3s ease;
+
+    .rp-section-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #333;
+      border-bottom: 2px solid $border;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    }
+  }
+
+  .rp-selector {
+    text-align: center;
+
+    .rp-section-title {
+      font-weight: 700;
+      margin-bottom: 30px;
+      margin-top: 10px;
+    }
+
+    .rp-button-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .rp-btn {
+      min-width: 180px;
+      justify-content: center;
+      text-align: center;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1px solid rgb(102, 96, 96) !important;
+      background: rgba($red, 0.03);
+      color: $dark;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform .12s ease, box-shadow .12s ease;
+
+      &.rp-btn-ghost { background: #fff; border-color: rgba(0,0,0,0.06); }
+      &.rp-btn-active {
+        background: $red;
+        color: #fff;
+        border-color: var(--tup-red);
+        box-shadow: 0 8px 20px rgba($red, 0.12);
+      }
+
+      &:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 22px rgba(0,0,0,0.06);
+      }
+    }
+  }
+
+  .rp-forms { display: grid; gap: 18px; }
+
+  .hidden { display: none !important; }
+
+  .rp-chart {
+    max-width: 100%;
+    max-height: 400px;
+    margin: auto;
+    display: block;
+  }
+
+  // Styles specific to tables.
+  .rp-card table {
+      width: 100%;
+      //table-layout: fixed;
+      border-collapse: separate;
+      border-spacing: 0;
+      border: 1px solid black;
+      border-radius: 12px;
+      overflow: hidden;
+
+      td, th {
+          padding: 12px 15px;
+          text-align: left;
+          font-size: 15px;
+          font-family: 'Poppins', sans-serif;
+          border: 1px solid rgb(70, 69, 69);
+      }
+
+      th {
+          background-color: #b63434;
+          font-weight: 600;
+          color: white;
+          text-align: center !important;
+          vertical-align: middle;
+      }
+
+      #table-body tr:nth-child(n+6) {
+      display: none;
+      }
+
+      tbody tr:nth-child(even) {
+          background-color: rgb(231, 229, 229);
+      }
+  }
+
+  /*make the card look better */
+  .rp-card {
+      border-radius: 12px;
+      overflow: hidden;
+  }
+
+  .rp-card-header {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: -20px;
+      margin-bottom: 20px;
+  }
+
+  /*  (side by side)*/
+  .rp-table-action {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px; /* space between buttons */
+  }
+
+  canvas {
+    margin-top: 20px !important;
+    margin-bottom: 20px !important;
+  }
+
+
+}
+
+
+/* ============================
+   RESPONSIVE BREAKPOINTS
+   ============================ */
+
+@media (max-width: 1020px) {
+    .proposal-row {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px; 
+  }
+
+  .proposal-field {
+      flex: 1;
+  }
+  
+}
+
+
+/* Tablet and below */
+@media (max-width: 768px) {
+
+
+
+
+    .proposal-row {
+        flex-direction: column;
+        gap: 10px;
+
+    }
+
+    .proposal-input {
+        width: 100%;
+        margin: 0;
+    }
+
+    .rp-page-container {
+        padding: 18px 30px;
+    }
+
+    .rp-card {
+        padding: 1.5rem !important;
+    }
+
+    .rp-selector .rp-button-grid {
+
+
+
+        gap: 10px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .chart-container,
+    .chart-container-circle {
+        width: 10%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .rp-chart {
+
+        width: 100%;
+        height: auto;
+    }
+
+    .rp-table-action {
+        flex-wrap: wrap;
+
+
+    }
+}
+
+
+
+/* Mobile (small phones) */
+@media (max-width: 480px) {
+
+    .proposal-label {
+        margin-left: 0;
+    }
+
+    .rp-page-container {
+        padding: 10px 16px;
+    }
+
+    .rp-card {
+        padding: 1rem !important;
+    }
+
+    .rp-section-title {
+        font-size: 1.25rem !important;
+    }
+
+    td, th {
+        font-size: 13px !important;
+        padding: 8px !important;
+    }
+
+    .rp-btn {
+        min-width: 140px !important;
+        padding: 8px 10px !important;
+        font-size: 0.85rem;
+    }
+
+    .chart-container-circle {
+        width: 260px;
+        height: 260px;
+    }
+}
+
+@media (max-width: 768px) {
+    .rp-card table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+        border-radius: 12px;
+    }
+
+    .rp-card table thead,
+    .rp-card table tbody,
+    .rp-card table tr,
+    .rp-card table th,
+    .rp-card table td {
+        display: inline-block;
+        white-space: nowrap;
+    }
+}
+
+/* Mobile (small phones) */
+@media (max-width: 480px) {
+    .rp-card table {
+        font-size: 13px;
+    }
+
+    .rp-card table th,
+    .rp-card table td {
+        padding: 8px 10px !important;
+    }
+}
+
+.chart-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.chart-count-box {
+    min-width: 120px;
+    text-align: center;
+    margin-left: 0px !important;
+    margin-right: auto;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+}
+
+.chart-count-box p {
+    margin: 6px 0;
+}
+
+.chart-box {
+    min-width: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+}

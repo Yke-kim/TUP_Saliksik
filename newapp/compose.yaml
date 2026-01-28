@@ -1,0 +1,68 @@
+services:
+  # 1. APPLICATION SERVICE (PHP-FPM)
+  app:
+    build:
+      context: .
+    # Use the app service name for networking, as defined in .env
+    container_name: laravel_app
+    restart: always
+    volumes:
+      # Mount the entire project into the container (for development/updates)
+      - .:/var/www/html
+      # Exclude vendor directory from volume mounting to use the one built in the image
+      - /var/www/html/vendor
+    environment:
+      # Ensure Laravel uses the DB service name for connection
+      - DB_HOST=db
+      # Use the same credentials defined below for the database
+      - DB_DATABASE=laravel_db
+      - DB_USERNAME=postgres
+      - DB_PASSWORD=root
+    # Expose port 9000 for Nginx connection (not directly for external access)
+    expose:
+      - 9000
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # 2. WEB SERVER SERVICE (NGINX)
+  web:
+    image: nginx:stable-alpine
+    container_name: nginx_web
+    restart: always
+    ports:
+      # Map host port 80 to container port 80 for web access
+      - 80:80
+    volumes:
+      # Mount the application code for Nginx access
+      - .:/var/www/html
+      # You MUST add a custom Nginx config file here (see note below)
+      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
+    environment:
+      - NGINX_CLIENT_MAX_BODY_SIZE=100M
+    depends_on:
+      - app
+
+  # 3. DATABASE SERVICE (POSTGRESQL)
+  db:
+    image: postgres:15-alpine # A recent, lightweight image
+    container_name: postgres_db
+    restart: always
+    environment:
+      POSTGRES_DB: laravel_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: root
+    volumes:
+      # Persist the database data
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: [ "CMD", "pg_isready", "-U", "postgres" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  db-data:
+
+# NOTE: You must create a file at ./docker/nginx/default.conf
+# This file tells Nginx how to forward requests to your 'app' service (PHP-FPM).

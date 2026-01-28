@@ -1,0 +1,429 @@
+// Styles for the Register and Login page containers.
+.wrapper,
+.wrapper-login,
+.wrapper-login-panelist {
+    width: 100%;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: var(--off-white);
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    font-size: 12pt;
+    font-family: "Poppins", sans-serif;
+}
+
+.wrapper {
+    max-width: max(30%, 600px);
+}
+
+.wrapper-login {
+    max-width: max(20%, 400px);
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+
+.wrapper-login-panelist {
+    max-width: max(20%, 400px);
+    margin-top: 50px;
+}
+
+#logged-nav-menu {
+    margin-top: 82.5px !important;
+    margin-right: 55% !important;
+}
+
+#logged-nav-menu-panelist {
+    margin-top: 100px !important;
+    margin-left: 120px !important;
+}
+
+#logged-nav-menu-faculty {
+    margin-top: 85px !important;
+    margin-left: 60% !important;
+}
+#faculty-nav{
+   margin-top: 82.5px !important;
+    margin-right: 50% !important;
+}
+
+.page-wrapper-panelist {
+  //background: url("@/images/tupmanila.png") center/cover no-repeat;
+  min-height: 100vh;
+}
+
+#firstname-input {
+    font-size: 9pt;
+    width: 30%;
+    margin-right: 10px;
+}
+
+#middlename-input {
+    font-size: 9pt;
+    width: 25%;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+#lastname-input {
+    font-size: 9pt;
+    width: 25%;
+    border-radius: 10px;
+}
+
+#title-input {
+    font-size: 9pt;
+    width: 30%;
+    margin-right: 10px;
+}
+
+#suffix-input {
+    font-size: 9pt;
+    width: 25%;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+#sex-input {
+    font-size: 9pt;
+    width: 25%;
+    border-radius: 10px;
+}
+
+
+/* file: resources/css/login-override.css (or append to resources/css/style.css) */
+/* Scope to the login wrapper so only login page is affected */
+.wrapper-login input:focus,
+.wrapper-login input:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: #c82333 !important; /* your site red */
+}
+
+/* ===============================
+   Login & Register Input Fix
+   =============================== */
+
+/* 🔹 Login Page - cleaner red-only border */
+.wrapper-login input {
+  border: 1px solid var(--text-input); /* light neutral border by default */
+  border-radius: 0 10px 10px 0;
+  transition: border-color 0.2s ease;
+}
+
+.wrapper-login input:hover,
+.wrapper-login input:focus {
+  border-color: var(--tup-red) !important;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Make sure icons (labels) stay aligned visually */
+.wrapper-login label {
+  border: none;
+  background-color: var(--tup-red);
+  color: #fff;
+  border-radius: 10px 0 0 10px;
+}
+
+/* 🔹 Register Page - no thick black borders */
+.wrapper input,
+.wrapper select {
+  border: 1px solid var(--text-input);
+  border-radius: 0 10px 10px 0;
+  transition: border-color 0.2s ease;
+  box-shadow: none;
+}
+
+.wrapper input:hover,
+.wrapper input:focus,
+.wrapper select:hover,
+.wrapper select:focus {
+  border-color: var(--tup-red);
+  outline: none;
+  box-shadow: none;
+}
+
+
+.wrapper-login-panelist .username-input,
+.wrapper-login-panelist .password-wrapper {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden; 
+    border: 1px solid #afafaf; 
+    transition: border-color 0.3s ease;
+}
+
+
+.wrapper-login-panelist .username-input:focus-within,
+.wrapper-login-panelist .password-wrapper:focus-within {
+   border-color: var(--tup-red) !important; 
+}
+
+.wrapper-login-panelist input[type="text"],
+.wrapper-login-panelist input[type="password"] {
+    border: none !important;
+    outline: none !important;
+    height: 100%;
+    flex-grow: 1;
+    padding-left: 15px;
+}
+
+
+.reset-email {
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 10px;
+
+  cursor: text; 
+  box-sizing: border-box; 
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.reset-email:hover {
+  border-color: #a71d2a;
+}
+
+.reset-email:focus {
+  border-color: #c41f3b;
+  outline: none; 
+
+}
+
+#email-add-reset {
+  margin-top: 10px;
+}
+
+.invalid-feedback{
+flex: auto;
+text-align: center;
+margin-top: 10px;
+color: var(--tup-red);
+margin-left: 23px;
+}
+
+#reset-link{
+  margin-top: 20px;
+}
+
+.register-link {
+    color: var(--tup-red); 
+    text-decoration: none;
+    transition: color 0.2s ease;
+    font-weight: bold;
+
+    &:hover {
+    color: #a71d2a;
+    text-decoration: underline; 
+    }
+}
+
+#email-input{
+  outline: none !important;
+}
+
+#password-input {
+ outline: none !important;
+}
+
+#password-input:hover {
+border-color: #a71d2a !important;
+    
+}
+
+
+
+/* Full name and Email */
+.firstname-input input,
+.middlename-input input,
+.lastname-input input,
+.email-input input,
+.campus-input select,
+.college-input select,
+.role-input select,
+.proposal-box input,
+.proposal-box textarea,
+.proposal-box select,
+.username-input input {
+  border: 1px solid var(--text-input) !important;
+  border-radius: 0 10px 10px 0;
+
+    &:hover,
+    &:focus,
+    &:focus-visible,
+    &:active {
+      border-color: var(--tup-red) !important;
+  }
+
+}
+
+@media(max-width: 1366px) {
+    .wrapper-login {
+        width: 500px !important; 
+        max-width: max(20%, 350px);
+        font-size: 12px;
+
+        input {
+          font-size: 14px !important;
+        }
+
+        button {
+          font-size: 16px;
+          width: 10px;
+          padding: 10px 50px;
+          text-align: center;
+          font-weight: 600;
+        }
+
+        .toggle-password-btn {
+          right: -30px !important;
+        }
+
+        .password-wrapper, .email-input {
+          width: 80%;
+        }
+
+        h1 {
+          font-size: 35px;
+        }
+    }
+
+    .wrapper {
+      width: min(500px, 100%);
+
+        input {
+          font-size: 13px !important;
+        }
+
+        button {
+          font-size: 16px;
+          width: 10px;
+          padding: 10px 50px;
+          text-align: center;
+          font-weight: 600;
+        }
+
+        .toggle-password-btn {
+          right: -30px !important;
+        }
+
+        .password-wrapper, .email-input {
+          width: 80%;
+        }
+
+        h1 {
+          font-size: 35px;
+        }
+
+        p {
+          font-size: 14px;
+        }
+    }
+}
+
+
+@media(max-width: 1100px) {
+    #firstname-input, #middlename-input, #lastname-input {
+        font-size: 8pt;
+    }
+    .wrapper {
+        width: min(600px, 100%);
+        font-size: 9pt;
+    }
+}
+
+@media(max-width: 600px) {
+    .wrapper {
+        width: min(350px, 100%);
+        font-size: 10pt;
+    }
+}
+
+@media (max-width:450px) {
+  .wrapper {
+    max-width: max(20%, 300px);
+    margin-top: 80px;
+    
+    .login-title {
+      font-size: 30px !important;
+    }
+
+    .campus-input,
+    .college-input,
+    .email-input,
+    .password-wrapper,
+    .role-input,
+    .name-input,
+    #name-input-register,
+    #affix-register {
+      width: 90%;
+      margin-left: -10px;
+    }
+
+    #firstname-input {
+    font-size: 9pt;
+    width: 40%;
+    margin-right: 10px;
+    }
+
+    #middlename-input {
+        font-size: 9pt;
+        width: 30%;
+        border-radius: 10px;
+        margin-right: 10px;
+    }
+
+    #lastname-input {
+        font-size: 9pt;
+        width: 30%;
+        border-radius: 10px;
+    }
+
+    #title-input {
+        font-size: 9pt;
+        width: 30%;
+        margin-right: 10px;
+    }
+
+    #suffix-input {
+        font-size: 9pt;
+        width: 25%;
+        border-radius: 10px;
+        margin-right: 10px;
+    }
+
+    #sex-input {
+        font-size: 9pt;
+        width: 25%;
+        border-radius: 10px;
+    }
+}
+
+.wrapper-login {
+    max-width: max(20%, 300px);
+    margin-top: 100px;
+    margin-bottom: 30px;
+
+    .login-title {
+      font-size: 30px !important;
+    }
+
+    .email-input,
+    .password-wrapper,
+    #register-button {
+      margin-left: -25px !important;
+    }
+
+    .forgot-link {
+      margin-left: -25px !important;
+    }
+
+    input {
+      max-width: 100%;
+    }
+}
+}

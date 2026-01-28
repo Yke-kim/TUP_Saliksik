@@ -1,0 +1,219 @@
+.breadcrumb-bar-wrapper {
+    position: sticky;
+    top: 140px !important; 
+    z-index: 998; 
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    min-height: 40px;
+    margin-bottom: 0;
+}
+
+.breadcrumb-left {
+    display: flex;
+    align-items: stretch;
+    min-width: 220px; 
+    transition: min-width 0.3s ease;
+}
+
+.breadcrumb {
+    display: flex;
+    width: 100%;
+}
+
+.breadcrumb-left-inner {
+    background: var(--tup-red);
+    color: #fff;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 50px;
+    font-weight: 700;
+    font-size: 18px;
+    height: 40px;
+    position: relative;
+    flex: 0 0 120%;
+    clip-path: polygon(0 0, 100% 0, 90% 100%, 0% 100%);
+    transition: padding 0.3s ease, font-size 0.3s ease;
+}
+
+.breadcrumb-title-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.breadcrumb-right {
+    background: var(--pale);
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 35px;
+    min-height: 40px;
+    height: 40px;
+}
+
+.breadcrumb-path {
+    font-size: 13px;
+    color: var(--text-dark);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-right: 8.5% !important;
+}
+
+.breadcrumb-link {
+    text-decoration: none;
+    color: var(--text-dark);
+    &:hover,
+    &:focus {
+        text-decoration: underline;
+        outline: none;
+    }
+}
+
+.breadcrumb-sep {
+    color: var(--muted);
+}
+
+.breadcrumb-current {
+    color: var(--text-dark);
+}
+
+.breadcrumb-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: static; 
+    margin-top: 75px;
+    margin-right: -90px;
+}
+
+.breadcrumb-bell-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+#notif-bell {
+    margin-top: -5px;
+    font-size: 1.5rem;
+    color: var(--tup-red);
+    transition: transform 0.2s ease, color 0.2s ease;
+    &:hover {
+        transform: scale(1.1);
+        color: #a3172f;
+    }
+}
+
+#notif-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: var(--tup-red);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 99%;
+    padding: 1px 7px;
+    min-width: 1px;
+    pointer-events: none;
+}
+
+@media (max-width: 1199px) {
+    .breadcrumb-bar-wrapper {
+        top: 140px !important;
+    }
+
+    .breadcrumb-left {
+        min-width: 190px; 
+    }
+
+    .breadcrumb-left-inner {
+        padding: 0 40px;
+        font-size: 17px;
+        flex: 0 0 115%;
+    }
+
+    .breadcrumb-right {
+        padding-right: 20px;
+    }
+}
+
+@media (max-width: 991px) {
+    .breadcrumb-left {
+        min-width: 160px; 
+    }
+
+    .breadcrumb-left-inner {
+        padding: 0 30px;
+        font-size: 16px;
+        clip-path: polygon(0 0, 100% 0, 85% 100%, 0% 100%);
+    }
+}
+
+@media (max-width: 899px) {
+    .breadcrumb-left {
+        min-width: 130px; 
+    }
+
+    .breadcrumb-left-inner {
+        padding: 0 20px;
+        font-size: 14px;
+        flex: 0 0 110%;
+    }
+
+    .breadcrumb-icons {
+        position: absolute; 
+        right: 160px; 
+        top: 13.5px; 
+        gap: 15px;
+    }
+
+    .breadcrumb-icons i,
+    .breadcrumb-icons img,
+    #notif-bell{ 
+        font-size: 1.5em !important;
+    }
+}
+
+@media (max-width: 575px) {
+    .breadcrumb-left {
+        min-width: 90px; 
+    }
+
+    .breadcrumb-left-inner {
+        padding: 0 10px;
+        font-size: 12px;
+        clip-path: polygon(0 0, 100% 0, 80% 100%, 0% 100%);
+    }
+
+    .breadcrumb-right {
+        justify-content: center;
+        padding-right: 0;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .breadcrumb-left {
+        display: none; 
+    }
+    
+    .breadcrumb-path {
+        right: 0;
+        margin-right: 0px !important;
+    }
+
+    .breadcrumb-icons {
+        position: absolute; 
+        right: 155px; 
+        top: 17.5px; 
+        font-size: 13px;
+        gap: 0px !important;
+    }
+}

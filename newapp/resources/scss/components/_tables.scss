@@ -1,0 +1,138 @@
+// Styles specific to tables.
+.card table {
+    width: 100%;
+    //table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid black;
+    border-radius: 12px;
+    overflow: hidden;
+
+    td, th {
+        padding: 12px 15px;
+        text-align: left;
+        font-size: 15px;
+        font-family: 'Poppins', sans-serif;
+        border: none;
+    }
+
+    th {
+        background-color: #b63434;
+        font-weight: 600;
+        color: white;
+        text-align: center !important;
+        vertical-align: middle;
+    }
+
+    #table-body tr:nth-child(n+6) {
+    display: none;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: rgb(231, 229, 229);
+    }
+
+    // Column widths
+    th:nth-child(1), td:nth-child(1) { width: 10%; text-align: center; }
+    th:nth-child(2), td:nth-child(2) { width: 20%; text-align: center; }
+    th:nth-child(3), td:nth-child(3) { width: 20%; text-align: center; }
+    th:nth-child(4), td:nth-child(4) { width: 15%; text-align: center; }
+    th:nth-child(5), td:nth-child(5) { width: 10%; text-align: center; }
+    th:nth-child(6), td:nth-child(6) { width: 10%; text-align: center; }
+    th:nth-child(7), td:nth-child(7) { width: 10%; text-align: center; }
+    th:nth-child(8), td:nth-child(8) { width: 18%; text-align: center; }
+}
+
+/* Make table look consistent */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+/* Keep table responsive */
+.table-responsive {
+    overflow-x: auto;
+}
+
+/*make the card look better */
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-header {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: -20px;
+    margin-bottom: 20px;
+}
+
+/*  (side by side)*/
+.table-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* space between buttons */
+}
+
+#panelist-ratings-table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+#panelist-rating-table-container {
+    width: 90%;
+}
+
+// THEMATIC AREA TABLES
+
+#thematic-area-table {
+    background-color: white !important;
+    border: .5px solid rgb(128, 126, 126) !important;
+    border-radius: 10px;
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+
+    th {
+        background-color: var(--tup-red);
+        color: white;
+        white-space: nowrap;
+        padding: 12px;
+    }
+
+    td {
+        white-space: nowrap;
+        padding: 10px;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: rgb(231, 229, 229);
+    }
+}
+
+
+
+#research-summary-table {
+    th:nth-child(1), td:nth-child(1) { width: 10%; text-align: center; }
+    th:nth-child(4), td:nth-child(4) { width: 10%; text-align: center; }
+}
+
+#research-panelist-proposal-ratings {
+    th:nth-child(1), td:nth-child(1) { width: 10% !important; text-align: center !important; }
+    th:nth-child(3), td:nth-child(3) { width: 6% !important; text-align: center !important; }
+    th:nth-child(4), td:nth-child(4) { width: 5% !important; text-align: center !important; }
+}
+
+@media (max-width: 1366px ) {
+    #panelist-accounts-table {
+    th:nth-child(1), td:nth-child(1) { width: 10% !important; text-align: center !important; }
+    th:nth-child(3), td:nth-child(3) { width: 0% !important; text-align: center !important; }
+    }
+}
+
+
+

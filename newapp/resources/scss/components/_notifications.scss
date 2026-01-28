@@ -1,0 +1,152 @@
+// Styles for the notification popup component.
+.notification-popup {
+    position: fixed;
+    right: 11%;
+    top: 140px;
+    width: 300px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    border-top-left-radius: 0px !important;
+    border-top-right-radius: 0px !important;
+    overflow: hidden;
+    z-index: 9999;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    display: none;
+}
+
+.notification-popup.visible {
+    display: block;
+}
+
+.notification-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--tup-red);
+    color: white;
+    padding: 10px 15px;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 1.3rem;
+    color: white;
+    cursor: pointer;
+    transition: opacity 0.2s;
+
+    &:hover {
+        opacity: 0.7;
+    }
+}
+
+.notification-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-height: 420px;
+    overflow-y: auto;
+}
+
+.notification-item {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: background 0.3s ease;
+
+    &.unread {
+        background-color: #fff5f5;
+    }
+
+    &.read {
+        background-color: #f8f8f8;
+    }
+
+    &:hover {
+        background-color: #f0f0f0;
+    }
+}
+
+.notification-title {
+    color: #b9192c;
+    font-weight: 600;
+}
+
+.notification-content {
+    margin-top: 5px;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.no-notifications {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.notification-meta {
+    color: #777;
+    font-size: 0.8rem;
+    margin-top: 5px;
+}
+
+.notification-footer {
+    text-align: center;
+    padding: 8px;
+    background: #fafafa;
+
+    a {
+        color: var(--tup-red);
+        ;
+        text-decoration: none;
+        font-weight: 500;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+/* Notification link styling */
+.notif-link {
+    color: #1d4ed8; //var(--tup-red)// Blue color to indicate clickable 
+    text-decoration: underline;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hover effect */
+.notif-link:hover {
+    color: #2563eb; /* Brighter blue on hover */
+    text-decoration: none; /* optional: remove underline */
+    transform: scale(1.05); /* slight scale effect */
+}
+
+#notifications-container {
+    margin-top: 30px;
+}
+
+@media (max-width: 1070px) {
+    #notifications-container {
+        max-width: 80% !important;
+        margin-top: 30px !important;
+    }
+}
+
+@media (max-width: 899px) {
+
+    #notifications-container {
+        max-width: 60% !important;
+        margin-top: 50px !important;
+    }
+
+    .notification-popup {
+        margin-top: 40px;
+        width: 90%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}

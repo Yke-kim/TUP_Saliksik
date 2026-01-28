@@ -1,0 +1,734 @@
+// Styles for all button-like elements.
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: var(--tup-red);
+    ;
+    color: #fff;
+    /* ✅ ensures white text even for <a class="btn"> */
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    margin: 10px 0;
+    transition: background-color 0.2s ease-in-out;
+}
+
+#draft-btn,
+#submit-btn {
+    padding: 10px;
+    width: 30% !important; /* Makes the button fill the container width */
+    margin-bottom: -10px;    /* Adds space if they stack */
+    font-size: 16px;
+}
+
+#edit-button-list-proposal {
+    background-color: #28a745;
+}
+
+.btn:hover {
+    background-color: var(--hover-dark-red);
+    color: #fff;
+    /* ✅ stay white on hover */
+    text-decoration: none;
+}
+
+.management-policy-button {
+    background-color: var(--tup-red);
+    padding: 10px;
+    font-size: 13px;
+    color: white;
+    font-weight: 600;
+    border-radius: 5px;
+    display: block;  
+    width: fit-content;   
+    margin: 0 auto;
+    margin-top: 30px;
+    transition: transform 0.2s ease;
+
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+
+.update-call-button {
+  font-family: 'Poppins', sans-serif;
+  text-decoration: none; 
+  color: white;
+  box-shadow: 0 6px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+
+  & + .update-call-button {
+      margin-left: -150px;
+  }
+
+  &:hover,
+  &:focus {
+      text-decoration: none; 
+      background-color: var(--hover-dark-red) !important;
+      color: white; 
+      transform: scale(1.03); 
+  }
+}
+
+#call-for-proposal-update-btn {
+    padding: 9px;
+}
+
+
+#view-research-revision-button {
+    font-size: 13px !important;
+}
+
+.panelist-dashboard-logout {
+    all: unset; 
+    background: var(--tup-red);
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    width: 10%;
+    padding: 10px 20px;
+    font-family: 'Poppins', sans-serif; 
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+.panelist-dashboard-logout:hover {
+    background: var(--hover-dark-red);
+}
+
+
+.btn-primary {
+    background: #c82333;
+    color: #fff;
+
+    &:hover {
+        background: var(--hover-dark-red);
+        color: white !important;
+    }
+}
+
+.btn.btn-primary:hover {
+    text-decoration: none;
+}
+
+.btn-secondary {
+    background: #6c757d;
+    color: #fff;
+
+    &:hover {
+        background: #5a6268;
+    }
+}
+
+.btn-approve-form {
+    all: unset;
+}
+
+.btn-save {
+    background: #4caf50;
+    color: white;
+
+    &:hover {
+        background: #3d8c40;
+    }
+}
+
+.btn-logout {
+    background: var(--tup-red);
+    color: white;
+    font-weight: bold;
+    width: 100px;
+    margin-top: 40px !important;
+    transition: transform 0.2s ease;
+    &:hover {
+        transform: scale(1.05);
+        background: var(--hover-dark-red);
+    }
+}
+
+.btn-update {
+    background: var(--tup-red);
+    ;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    padding: 10px 16px;
+    font-size: 0.9rem;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+
+    &:hover {
+        background: #a51a32;
+    }
+}
+
+.btn-activate {
+    background-color: #28a745;
+    border-color: #28a745;
+    color: white;
+
+    &:hover,
+    &:focus {
+        background-color: #106123 !important;
+        border-color: #106123 !important;
+        color: white;
+    }
+}
+
+.urds-user-accounts button{
+    padding: 12px !important;
+}
+
+.btn-deactivate {
+    background-color: #dc3545 !important;
+    border-color: #dc3545 !important;
+    color: white;
+
+    &:hover,
+    &:focus {
+        background-color: #aa1c2a !important;
+        border-color: #aa1c2a !important;
+        color: white;
+    }
+}
+
+.back-button {
+    background-color: var(--tup-red);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.2s ease-in-out, transform 0.1s ease-in-out;
+    display: inline-block;
+    position: sticky;
+    top: 25.5%;
+    left: 5%;
+    z-index: 1000;
+
+    &:hover {
+        background-color: var(--hover-dark-red);
+        transform: scale(1.03);
+    }
+
+    &:active {
+        background-color: var(--hover-dark-red);
+        transform: scale(0.98);
+    }
+}
+
+.btn-verify {
+    display: inline-block;
+    background-color: #c41f3b;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: -5px; 
+    width: 100%;
+    max-width: 120px; 
+}
+
+.btn-verify:hover {
+    background-color: #a51932;
+    transform: scale(1.03);
+}
+
+.btn-approve {
+    &:hover {
+    text-decoration: none !important;
+  }
+}
+
+.btn-approve,
+.return {
+    display: inline-block;
+    background-color: var(--tup-red);
+    color: white !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    border: none;
+    width: fit-content !important;
+    border-radius: 100px;
+    padding: 0.85em 4em;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.1s ease;
+
+    &:hover,
+    &:focus {
+        background-color: var(--hover-dark-red);
+        color: white !important;
+        transform: scale(1.03);
+    }
+
+    &:active {
+        transform: scale(0.97);
+    }
+}
+
+.update-btn-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.btn-updateproposal {
+    background: var(--tup-red);
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 24px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-updateproposal:hover {
+    background: var(--hover-dark-red);
+    color: #fff;
+}
+
+.btn-proceed {
+    background: var(--tup-red);
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 24px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    display: block;            
+    margin: 30px auto;       
+    width: fit-content;          
+    text-align: center;
+}
+
+.btn-proceed:hover {
+    background-color: var(--hover-dark-red);
+    color: white !important;
+    transform: scale(1.03);
+}
+
+
+#for-approval-revision-button button {
+    padding: 10px !important;
+    border: 1;
+    margin: 5px;
+    font-size: 1em;
+    margin-top: 30px;
+    margin-bottom: -30px;
+    width: 180px;
+}
+
+.add-panelist-buttons {
+    display: flex;
+    gap: 10px;
+
+    button,
+    a {
+        font-size: 1rem;
+        padding: 10px 20px;
+    }
+}
+
+
+.password-wrapper {
+    position: relative; /* so the button can be positioned inside */
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper input[type="password"] {
+    width: 100%;
+    border: 1px solid #afafaf;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+}
+
+.password-wrapper button {
+    all: unset;
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #777;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.password-wrapper button:hover {
+    color: var(--tup-red);
+}
+
+/* Forgot password link styling used on auth/login pages */
+.forgot-link {
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: var(--tup-red);
+    transition: color 0.15s ease, text-decoration 0.15s ease;
+    font-weight: bold;
+
+    &:hover,
+    &:focus {
+        color: var(--tup-red);
+        text-decoration: underline;
+    }
+}
+
+#edit-button,
+.btn-deactivate,
+.btn-activate {
+    padding: 10px 20px;
+    line-height: 1.2;
+}
+
+#edit-button {
+    padding: 8px 20px 10px;
+}
+
+#submit-btn {
+    background-color: #28a745;
+    cursor: pointer;
+    opacity: 1;
+    transition: all 0.2s ease-in-out;
+
+    &:hover {
+        background-color: #106123;
+    }
+
+    // DISABLED STATE (When checkbox is unchecked)
+    &:disabled {
+        background-color: #6c757d; /* Bootstrap Gray */
+        cursor: not-allowed;       /* Shows 'stop' symbol */
+        opacity: 0.6;              /* Makes it look faded */
+        pointer-events: none;      /* Prevents clicking */
+    }
+}
+
+/* Proceed Checkbox */
+.proceed-check,
+.proceed-check * {
+    all: unset;           
+    margin: 0;            
+    padding: 0;
+    box-sizing: content-box;
+    font: inherit;      
+    color: inherit;
+}
+
+
+.proceed-check {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.proceed-check input[type="checkbox"] {
+    all: unset;             
+    appearance: checkbox;   
+    -webkit-appearance: checkbox; 
+    accent-color: #c41f3b;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    margin: 0;
+}
+
+/* Optional: reset the span text */
+.proceed-check .span-proceed {
+    all: unset;
+    display: inline;
+}
+
+.return {
+    background-color: white;
+    color: var(--tup-red) !important;
+    border: 2px solid var(--tup-red);
+}
+
+#cancel-add-panelist {
+    width: 25%;
+}
+
+.update-create-button {
+    background: var(--tup-red);
+    color: #fff !important;
+    border: none;
+    border-radius: 25px;
+    margin-top: 20px !important;
+    padding: 5px 5px !important;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    width: 145px !important;
+    height: 38px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    &:hover {
+        background: var(--hover-dark-red);
+    }
+}
+
+#delete-all-btn {
+    display: block;
+    width: fit-content;
+    margin: 20px auto !important;
+    margin-top: 30px !important;
+    margin-bottom: -10px !important;
+
+}
+
+/* -----------------------------
+   Download & View Buttons
+----------------------------- */
+.btn-download,
+.btn-view {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: 8px 22px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s ease-in-out;
+    margin-right: 8px;
+    border: 2px solid transparent;
+}
+
+/* 🟥 View = Like cancel-button style */
+.btn-view {
+    background-color: white;
+    color: var(--tup-red);
+    border: 2px solid var(--tup-red);
+
+    &:hover,
+    &:focus {
+        background-color: var(--tup-red);
+        color: white !important;
+        text-decoration: none !important;
+        transform: scale(1.03);
+    }
+    &:active {
+        transform: scale(0.97);
+    }
+}
+
+/* 🟥 Download = Like approve-button style */
+.btn-download {
+    background-color: var(--tup-red);
+    color: white;
+    border: 2px solid var(--tup-red);
+
+    &:hover,
+    &:focus {
+        background-color: var(--hover-dark-red);
+        color: white !important;
+        text-decoration: none !important;
+        transform: scale(1.03);
+    }
+    &:active {
+        transform: scale(0.97);
+    }
+}
+
+#delete-file,
+.btn-delete {
+    background-color: var(--tup-red);
+    color: white;
+    border: 2px solid var(--tup-red);
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: 8px 22px;
+    text-decoration: none;
+    cursor: pointer;
+
+    &:hover,
+    &:focus {
+        background-color: var(--hover-dark-red);
+        color: white !important;
+        text-decoration: none !important;
+        transform: scale(1.03);
+    }
+    &:active {
+        transform: scale(0.97);
+    }
+}
+
+#view-rated-proposals {
+    background-color: var(--tup-red);
+    color: white !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: .85rem;
+    font-weight: 400;
+    border: none;
+    border-radius: 5px;
+    padding: 0.3em 1.3em;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.1s ease;
+
+    &:hover,
+    &:focus {
+        background-color: var(--hover-dark-red);
+        color: white !important;
+        transform: scale(1.03);
+    }
+
+    &:active {
+        transform: scale(0.97);
+    }
+}
+
+#account-settings-button {
+    width: 120px;
+    margin-top: 20px !important;
+    padding: 10px;
+    font-size: 13px;
+}
+
+// RESEARCH PAGE FILTER BUTTONS
+.research-filter-container {
+  text-align: center;
+  margin: 20px 0 10px 0;
+
+  .research-filter-button,
+  #all-research,
+  #ongoing-research,
+  #ongoing-research-update,
+  #completed-research {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    padding: 8px 16px;
+    margin: 5px;
+    border: 1px solid #c41f3b !important;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: transparent;
+    color: black;
+    transition: background-color 0.2s, color 0.2s;
+
+    &.status-active {
+      background-color: #c41f3b;
+      color: white !important;
+    }
+
+    &:hover {
+      background-color: #c41f3b;
+      color: white;
+    }
+  }
+}
+
+.unlogged-login-button a {
+    background-color: var(--tup-red);
+    color: white !important;
+    padding: 8px 16px !important;
+    border-radius: 5px;
+    transition: background-color 0.2s ease, transform 0.2s ease !important;
+    
+    text-decoration: none !important;
+    border-bottom: none !important; 
+    box-shadow: none !important; 
+
+    &:hover {
+        background-color: var(--hover-dark-red);
+        color: white !important;
+        text-decoration: none !important;
+        box-shadow: 0 0 0 3px var(--hover-dark-red);
+    }
+}
+
+.unlogged-login-button a::after, 
+.unlogged-login-button a::before {
+    display: none !important;
+    content: none !important;
+    width: 0 !important;
+    background: transparent !important;
+}
+
+// EXPORT CSV BUTTON
+
+.csv-button {
+    text-align: center;
+}
+
+.csv-button-area {
+    text-align: right;
+}
+
+#csv-button {
+    background-color: #28a745 !important;
+    width: 90px;
+}
+
+#register-button {
+    all: unset;
+    background-color: var(--tup-red);
+    cursor: pointer;
+    color: white;
+    padding: 8px 136px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    margin-bottom: -10px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+
+    &:hover { 
+        background-color: #a71d2a;
+        transform: scale(1.05);
+    }
+}
+
+.register-button {
+    padding: 8px 204px !important;
+    margin-top: 10px !important;
+}
+
+@media (max-width: 899px) {
+    .research-filter-container {
+        margin-top: 40px !important;
+    }
+}
+
+@media (max-width: 510px) {
+    #draft-btn,
+    #submit-btn {
+        padding: 10px;
+        width: 50% !important; /* Makes the button fill the container width */
+        margin-bottom: -10px;    /* Adds space if they stack */
+        font-size: 13px;
+    }
+    .back-button {
+        display: none;
+    }
+}

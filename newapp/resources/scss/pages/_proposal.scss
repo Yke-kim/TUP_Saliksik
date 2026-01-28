@@ -1,0 +1,560 @@
+// Styles related to the proposal feature/page.
+.proposal-container-1,
+.proposal-container-2 {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    margin-top: 60px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.proposal-item-1,
+.proposal-item-2 {
+    position: relative;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 10px 20px rgba(24, 20, 20, 0.08);
+    padding: 50px 60px;
+    display: flex;
+    align-items: center;
+    min-width: 200px;
+    max-width: 250px;
+    transition: box-shadow 0.2s, transform 0.2s;
+    cursor: pointer;
+    flex: 1 1 300px;
+
+    &:hover {
+        box-shadow: 0 8px 24px rgba(196, 31, 59, 0.18);
+        transform: translateY(-6px) scale(1.04);
+
+        .all-sub-count {
+            background-color: white;
+            color: var(--tup-red);
+        }
+    }
+
+    i {
+        font-size: 3.5rem;
+        margin-right: 20px;
+        color: var(--tup-red);
+        ;
+    }
+
+    div {
+        font-family: "Poppins", sans-serif;
+        font-size: 1.12rem;
+        font-weight: 600;
+        text-align: center;
+    }
+}
+
+/*  NEW: Proper vertical alignment for Announcement Upload Row */
+.announcement-upload-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    .call-for-proposal-p {
+        font-weight: 600;
+        font-family: 'Poppins', sans-serif;
+        margin-bottom: 0px;
+        margin-top: -20px;
+        font-size: 0.9rem;
+    }
+
+    #call-for-proposal-title {
+    width: 100%;
+    }
+
+    #announcement-images-input-call-for-proposal {
+        width: 100%;
+
+        input[type="file"] {
+            width: 177%;
+            padding: 9px;
+            margin-left: 0px;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            background-color: #fff;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.95rem;
+        }
+    }
+}
+
+.proposal-item-1,
+.proposal-item-2 {
+    
+
+    &:hover {
+        background-color: var(--tup-red);
+        color: white;
+
+         .proposal-icon {
+             filter: brightness(0) invert(1);
+         }
+    }
+}
+
+
+.proposal-icon {
+    width: 80px;
+    height: auto;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.all-sub-count {
+    color: white;
+    background-color: var(--tup-red);
+    font-weight: bold;
+    font-family: "Poppins", sans-serif; 
+    
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    z-index: 10;
+
+    height: 50px;
+    width: 50px;
+    border-radius: 50%; 
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 1.5rem !important; 
+    box-sizing: border-box; 
+}
+
+// Proposal Submission Form
+.wrapper-proposal-submission {
+    width: 60%;
+    max-width: max(70%, 100px);
+    margin: 40px auto 20px;
+    padding: 20px;
+    background-color: var(--off-white);
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-size: 12pt;
+    margin-top: 0px;
+    font-family: "Poppins", sans-serif;
+}
+
+.proposal-form {
+    width: min(1300px, 100%);
+    margin: 20px auto 50px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: -10px;
+    box-sizing: border-box;
+}
+
+.button-row {
+    display: flex;
+    gap: 10px;
+}
+
+.proposal-box,
+.proposal-file-box {
+    display: flex;
+    flex-direction: column; /* stack vertically */
+    align-items: flex-start;
+    margin-top: 15px;
+    gap: 5px; /* small spacing between label and input */
+}
+
+.researcher-category option{
+    width: 100px !important;
+}
+
+// Call for Proposal Announcement in Proposal TAB (Faculty)
+
+.call-for-proposal-announcement {
+    background-color: #fff3f3;
+    border: 2px solid #f5c6cb;
+    padding: 15px 20px;
+    margin-bottom: 20px !important;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: .5% !important;
+    font-family: 'Poppins', sans-serif;
+}
+.call-for-proposal-announcement-text {
+    margin: 0;
+    font-size: 1rem;
+    color: #721c24;
+    text-align: center;
+}
+
+.proposal-box {
+    input {
+        border-radius: 10px !important;
+        height: 40px;
+        margin-top: 5px;
+        width: 100%; /* full width under label */
+    }
+
+    textarea {
+        border-radius: 20px;
+        width: 96%;
+        height: 120px;
+        padding: 12px 16px;
+        border: 1px solid #ccc;
+        resize: vertical;
+        font-family: "Poppins", sans-serif;
+        font-size: 1rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        outline: none;
+        transition: border 0.2s ease-in-out;
+        margin-top: 5px;
+
+        &:focus {
+            border-color: var(--tup-red);
+        }
+    }
+}
+
+.proposal-file-box {
+    display: flex;
+    flex-direction: column; /* stack label + file input */
+    align-items: flex-start;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.proposal-file-box .proposal-p {
+    flex: 1 1 250px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    margin-bottom: -22px;
+}
+
+.proposal-file-box p a {
+    color: var(--tup-red);
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.proposal-file-box p a:hover {
+    text-decoration: underline;
+}
+
+.proposal-file-box > p {
+    flex: 1 1 300px;
+    font-size: 0.95rem;
+    color: #555;
+    margin: 0;
+}
+
+.proposal-file-box input[type="file"] {
+    flex: 0 0 220px;
+    padding: 8px 14px;
+    border: 2px solid var(--tup-red);
+    border-radius: 20px;
+    background: white;
+    color: var(--tup-red);
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.proposal-file-box input[type="file"]:hover {
+    background-color: var(--tup-red);
+    color: white;
+}
+
+.proposal-p {
+    margin: 0;
+    font-weight: 600;
+    text-align: left; /* now on top, aligned to left */
+}
+
+.proposal-file-box {
+    justify-content: flex-start;
+    gap: 15px;
+}
+
+#file1,
+#file1b,
+#file2,
+#file3 {
+    all: unset;
+    cursor: pointer;
+    width: auto;
+    min-width: 150px;
+    font-family: "Poppins", sans-serif;
+    font-size: 0.9rem;
+    padding: 10px 15px;
+    border-radius: 20px;
+    text-align: right;
+    margin-top: -200px;
+}
+
+.proposal-text {
+    font-size: 2rem;
+    color: black;
+    display: inline-block;
+    padding: 8px 24px;
+    text-align: center;
+    margin-bottom: -80px;
+}
+
+#proposal-description {
+    height: 200px;
+}
+
+.submit-button {
+    margin-bottom: -40px;
+}
+
+// Proponents
+#proponents-wrapper {
+    flex: 1;
+    width: 105%;
+    max-width: 104%;
+}
+
+.proponent-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+
+    input,
+    select {
+        flex: 1;
+    }
+
+    input {
+        height: 40px;
+        margin-top: 10px;
+        border-radius: 10px !important;
+    }
+
+    select {
+        border-radius: 10px !important;
+        height: 40px;
+        padding: 0 12px;
+        border: 1px solid #ccc;
+        font-family: "Poppins", sans-serif;
+        font-size: 0.95rem;
+        outline: none;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        transition: border 0.2s ease-in-out;
+        margin-top: 10px;
+    }
+
+    button {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        border: none;
+        background-color: var(--tup-red);
+        color: #fff;
+        font-size: 18px;
+        font-weight: bold;
+        display: flex;
+        margin-left: -40px;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        line-height: 1;
+        padding: 0;
+
+        &:hover {
+            background-color: #a91830;
+        }
+    }
+}
+
+.remove-proponent,
+.add-proponent {
+    margin: 0 !important; 
+    height: 30px !important; 
+    width: 30px !important;
+    margin-top: 10px !important;
+}
+
+.researcher-sex {
+    font-size: 0.9em !important; 
+    flex-grow: 0.35 !important; 
+    width: 120px !important; 
+}
+
+
+#thematic-area {
+    border-radius: 10px !important;
+    width: 99.6%;
+}
+
+// Proposal view container
+.container {
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    max-width: 1000px;
+    margin: 10px auto;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    overflow-wrap: break-word; 
+    word-wrap: break-word;
+
+    h2 {
+        color: #b3002d;
+        font-size: 1.9rem;
+        margin-bottom: 20px;
+        font-weight: 700;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 10px;
+    }
+
+    h4 {
+        margin-top: 30px;
+        font-size: 1.3rem;
+        font-weight: 600;
+        color: #b3002d;
+        border-left: 5px solid #b3002d;
+        padding-left: 12px;
+    }
+
+    p {
+        margin: 8px 0;
+        font-size: 15px;
+        color: #202020;
+        word-break: break-word;
+    }
+
+    strong {
+        color: #000;
+    }
+
+    .info-block {
+        margin-bottom: 12px;
+        padding: 10px 15px;
+        border-left: 3px solid #e5e5e5;
+        background: #fafafa;
+        border-radius: 6px;
+    }
+
+    ul {
+        list-style: disc;
+        padding-left: 22px;
+        margin-top: 10px;
+
+        li {
+            margin-bottom: 6px;
+            font-size: 15px;
+            color: #d80000;
+            word-break: break-word;
+        }
+    }
+
+    a {
+        cursor: pointer;
+
+        &:hover {
+            color: #8c0024;
+            text-decoration: underline;
+        }
+    }
+}
+
+ul.proponents-list {
+    list-style-type: none;
+    padding-left: 0;
+    margin-left: 20px;
+
+    li {
+        color: #000;
+        font-weight: 500;
+    }
+}
+
+@media (max-width: 1366px) {
+
+    .wrapper-proposal-submission {
+        min-width: 75% !important;
+    }
+
+    .proposal-container-1,
+    .proposal-container-2 {
+        gap: 50px;
+    }
+
+    .proposal-item-1,
+    .proposal-item-2 {
+        padding: 30px 40px;
+        font-size: 100px !important;
+        gap: 10px;
+
+        .proposal-container-p {
+            font-size: 15px;
+        }
+
+        .all-sub-count {
+            right: -10px;
+            top: -15px;
+            height: 40px;
+            width: 40px;
+            font-size: 1.3rem !important; 
+        }
+    }
+}
+
+@media (max-width: 900px) {
+
+    .proposal-container-1,
+    .proposal-container-2 {
+        align-items: center;
+        gap: 30px;
+    }
+
+    .proposal-item-1,
+    .proposal-item-2 {
+        width: 100%;
+        padding: 30px 30px;
+        flex-direction: row;
+        text-align: center;
+    }
+    
+    .call-for-proposal-announcement {
+        width: 80% !important;
+        margin-top: 3% !important;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .proposal-file-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .proposal-file-box .proposal-p,
+    .proposal-file-box > p,
+    .proposal-file-box input[type="file"] {
+        width: 100%;
+    }
+}
+
+@media (max-width: 649px) {
+    .proposal-container-2 {
+        margin-top: 30px !important;
+    }
+}
+
+@media (max-width: 575px) {
+    .call-for-proposal-announcement {
+        margin-top: 25px !important;
+    }
+}

@@ -1,0 +1,390 @@
+// Styles for the URDS Dashboard page.
+.urds-container-1,
+.urds-container-2,
+.urds-container-3 {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.urds-box1,
+.urds-box2,
+.urds-box3 {
+    display: flex;
+    justify-content: center; /* Centers content horizontally */
+    align-items: center;     /* Centers content vertically */
+    position: relative;
+    background: #fff;
+    border-radius: 18px;
+    padding: 50px 60px;
+    flex-direction: row;
+    gap: 20px;
+    transition: box-shadow 0.2s, transform 0.2s;
+    cursor: pointer;
+    flex: 1 1 300px;
+    
+    /* ADD THIS: Ensures all text inside is centered by default */
+    text-align: center; 
+}
+
+.urds-box1,
+.urds-box2 {
+    box-shadow: 0 4px 16px rgba(219, 32, 32, 0.08);
+    max-width: 122px;
+    height: 10px;
+
+    &:hover {
+        background-color: var(--tup-red);
+        color: white;
+
+        .urds-box1-text {
+            color: rgb(241, 241, 241) !important; 
+        }
+
+        .btn-update {
+            background-color: white;
+            color: black;
+            border: 1px solid black;
+        }
+
+        .urds-sub-count {
+            background-color: white;
+            color: black;
+        }
+    }
+}
+
+.urds-box3 {
+    max-width: 705px;
+    height: 400px;
+}
+
+.urds-box1:hover {
+    box-shadow: 0 8px 24px rgba(196, 31, 59, 0.18);
+    transform: translateY(-6px) scale(1.04);
+}
+
+.urds-box1 div {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+.urds-box1-text {
+    font-weight: 400;
+}
+
+.urds-title-analytics {
+    position: absolute;
+    top: 20px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+.urds-box-title {
+    /* CHANGED: Removed absolute, bottom, left */
+    position: relative; 
+    
+    font-family: "Poppins", sans-serif;
+    font-size: .9rem; /* Slightly adjusted for better center balance */
+    font-weight: 600;
+    
+    /* CHANGED: Center the text itself */
+    text-align: center; 
+    width: 100%;
+    margin: 0;
+    padding: 0 !important;
+}
+
+.urds-sub-count {
+    position: absolute; /* Keeps it independent of the centered text */
+    top: -10px;          /* Adjusted slightly for better look */
+    right: -10px;        /* Adjusted slightly for better look */
+    font-size: 1rem;
+    padding: 4px 12px;
+    border-radius: 999px;
+    z-index: 10;
+    font-weight: bold;
+    background-color: var(--tup-red);
+    color: white;
+}
+
+.welcome {
+    color: var(--tup-red);
+    font-weight: 800;
+    font-size: 1.5rem;
+    font-family: "Poppins", sans-serif;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+
+.call-for-proposal-p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.research-c-p {
+    font-size: 1.5em;
+    margin-top: -10px;
+    margin-left: 700px !important;
+    font-weight: bolder;
+    font-family: "Poppins", sans-serif;
+    color: var(--tup-red);
+}
+
+#panelist-dashboard {
+    width: 100%;
+}
+
+#call-for-proposals,
+#banner-announcement {
+    flex: none !important;
+    width: 100%;
+}
+
+#call-for-proposals {
+    max-width: 705px;
+    display: flex;
+    gap: 120px;
+}
+
+#call-for-proposals div {
+    text-align: center;
+    align-self: center; /* Ensures vertical centering */
+}
+
+#banner-announcement {
+    max-width: 412px;
+}
+
+.panelist-text {
+    font-family: "Poppins", sans-serif;
+    font-size: .9rem;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.3;
+    word-break: break-word;
+    width: 100%; /* Ensure it takes space to center properly */
+}
+
+@media (max-width: 1701px) {
+    #call-for-proposals {
+        min-width: 1328px !important;
+        font-size: 13px !important;
+        margin-bottom: -20px;
+    }
+
+    .urds-box1 {
+        min-width: 328px !important;
+    }
+
+    .urds-box3 {
+        min-width: 80% !important;
+        margin-bottom: -20px;
+    }
+
+    #urds-pending-coordinator-verification {
+        margin-top: 10px;
+    }
+
+    #urds-pending-research-proposal-for-approval {
+        margin-top: 10px;
+    }
+
+
+    #panelist-accounts,
+    #urds-panelist-for-printing{
+        margin-top: -20px;
+    }    
+
+    #urds-total-user-in-campus,
+    #urds-college-user-chart {
+        margin-top: 10px !important;
+    }
+
+    #panelist-accounts {
+        margin-bottom: 0px !important;
+    }
+
+    #urds-college-user-chart {
+        min-height: 200px !important;
+    }
+
+    #urds-proposal-summary {
+        min-height: 250px !important;
+        margin-bottom: 20px;
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 1440px) {
+    #call-for-proposals {
+        min-width: 80% !important;
+        font-size: 13px !important;
+        margin-bottom: -20px;
+    }
+
+    .urds-box1 {
+        min-width: 18.5% !important;
+    }
+
+    .urds-box3 {
+        min-width: 80% !important;
+        margin-bottom: -20px;
+    }
+
+    #urds-pending-coordinator-verification {
+        margin-top: 10px;
+    }
+
+    #urds-pending-research-proposal-for-approval {
+        margin-top: 10px;
+    }
+
+
+    #panelist-accounts,
+    #urds-panelist-for-printing{
+        margin-top: -20px;
+    }    
+
+    #urds-total-user-in-campus,
+    #urds-college-user-chart {
+        margin-top: 10px !important;
+    }
+
+    #panelist-accounts {
+        margin-bottom: 0px !important;
+    }
+
+    #urds-college-user-chart {
+        min-height: 200px !important;
+    }
+
+    #urds-proposal-summary {
+        min-height: 250px !important;
+        margin-bottom: 20px;
+        margin-top: 10px;
+    }
+}
+
+
+
+@media (max-width: 1100px) {
+    #urds-welcome {
+        margin-top: 5% !important;
+        margin-left: 4% !important;
+    }
+
+    #banner-announcements-container {
+        min-width: 70% !important;
+    }
+
+    #call-for-proposals {
+        min-width: 74.5% !important;
+        font-size: 13px !important;
+        min-height: 50px !important;
+    }
+
+    .urds-box1 {
+        min-width: 25.5% !important;
+    }
+
+    .urds-box3 {
+        min-width: 80% !important;
+        margin-bottom: -20px;
+    }
+
+    #urds-campus-users-title {
+        margin-top: 1000px !important;
+    }
+
+    #urds-research-with-updates,
+    #urds-all-research,
+    #urds-pending-research-proposal-for-approval,
+    #panelist-accounts,
+    #urds-panelist-for-printing{
+        margin-top: -20px;
+    }
+
+    #urds-pending-coordinator-verification {
+        margin-top: 10px;
+    }
+    
+    #urds-total-user-in-campus,
+    #urds-college-user-chart {
+        margin-top: 10px !important;
+    }
+
+    #panelist-accounts {
+        margin-bottom: 0px !important;
+    }
+
+    #urds-college-user-chart {
+        min-height: 300px !important;
+    }
+
+    #urds-proposal-summary {
+        min-height: 350px !important;
+        margin-bottom: 20px;
+        margin-top: 10px;
+    }
+
+}
+
+@media (max-width: 600px) {
+    #urds-welcome {
+        margin-top: 10% !important;
+    }
+
+    #banner-announcements-container {
+        min-width: 60% !important;
+    }
+
+    #call-for-proposals {
+        min-width: 70% !important;
+        font-size: 13px !important;
+        min-height: 50px !important;
+        margin-bottom: -20px;
+    }
+
+    .urds-box1,
+    .urds-box2 {
+        min-width: 60% !important;
+        break-inside: avoid;
+    }
+
+    .urds-box3 {
+        max-width: 87% !important;
+        margin-bottom: -30px;
+        padding: 15px;
+    }
+
+    #urds-research-with-updates,
+    #urds-all-research,
+    #urds-pending-coordinator-verification,
+    #urds-pending-research-proposal-for-approval,
+    #panelist-accounts,
+    #urds-panelist-for-printing{
+        margin-top: -20px;
+    }
+
+    #urds-total-user-in-campus,
+    #urds-college-user-chart {
+        margin-top: 10px !important;
+    }
+
+    #panelist-accounts {
+        margin-bottom: 0px !important;
+    }
+
+}
+
+@media (max-width: 400px){
+    #urds-welcome {
+        margin-top: 12.5% !important;
+    }
+}

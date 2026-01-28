@@ -1,0 +1,495 @@
+/* ================================
+   PANELIST RATING PAGE
+================================ */
+.panelist-rating {
+  font-family: "Poppins", sans-serif;
+  color: black;
+  background-color: #fafafa;
+  min-height: 100vh;
+}
+
+.panelist-rating-wrapper {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+#panelist-instruction {
+  font-size: 16px;
+  color: var(--tup-red);
+}
+
+#panelist-reminder{
+  font-size: 16px;
+  color: var(--tup-red);
+  text-align: center;
+}
+
+
+/* ================================
+   BACK BUTTON
+================================ */
+#panelist-back {
+    background-color: var(--tup-red);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.2s ease-in-out, transform 0.1s ease-in-out;
+    display: inline-block;
+    position: sticky;
+    top: 2%;
+    left: 2%;
+    z-index: 1000;
+
+    &:hover {
+        background-color: var(--hover-dark-red);
+        transform: scale(1.03);
+    }
+
+    &:active {
+        background-color: var(--hover-dark-red);
+        transform: scale(0.98);
+    }
+}
+/* ================================
+   LEFT SIDE (IFRAME PANEL)
+================================ */
+.rating-iframe-container {
+  flex: 1;
+  border-right: 1px solid #ccc;
+
+  iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+}
+
+/* ================================
+   RIGHT SIDE (FORM PANEL)
+================================ */
+.rating-form-container {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+  height: 100vh;
+  box-sizing: border-box;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  .rating-form-inner {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100% !important;
+    max-width: 900px;
+
+    .header-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      margin: 0;
+      border: 0px solid #000 !important;
+    }
+
+    .header-logo img {
+      margin-left: -20px;
+      margin-top: 21px;
+      max-width: 150px;
+      height: auto;
+    }
+  }
+}
+
+.form-heading {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: -40px;
+  color: var(--tup-red);
+}
+
+/* ================================
+   HEADER TABLE
+================================ */
+.header-table {
+  width: 130%;
+  border-collapse: collapse;
+  font-family: "Poppins", sans-serif;
+  color: #000;
+  margin-bottom: 10px;
+  border-radius: 0px !important;
+  text-align: center;
+  border: 2px solid #080808;
+
+  th,
+  td {
+    border: 0px solid #080808;
+    padding: 8px 12px;
+    border-radius: 0px !important;
+    vertical-align: top;
+    word-break: break-word;
+  }
+
+  tr:first-child td {
+    border-bottom: 2px solid #080808;
+  }
+
+  td:first-child {
+    border-right: 2px solid #080808;
+  }
+
+  tr + tr td {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+}
+
+.table-divider-row td {
+  border-top: 2px solid #080808 !important;
+}
+
+.third-row-header {
+  font-size: 12px !important;
+
+  td {
+    border: 0px solid #000 !important;
+    padding: 8px !important;
+  }
+}
+
+.header-right {
+  width: 40%;
+  vertical-align: top;
+  padding: 0;
+
+  td:first-child {
+    width: 50% !important;
+  }
+
+  td:nth-child(2) {
+    width: auto !important;
+    padding: 0px !important;
+  }
+}
+
+/* ================================
+   HEADER LEFT SECTION
+================================ */
+.header-info {
+  width: 65%;
+  vertical-align: top;
+  padding: 10px 15px;
+  padding-top: 5px !important;
+  border-left: 2px solid #080808 !important;
+  border-right: 2px solid #080808 !important;
+
+  h3 {
+    font-size: 15px;
+    margin-bottom: 20px;
+    color: var(--tup-red);
+  }
+
+  p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.4;
+    font-weight: 500;
+    margin-bottom: 10px;
+  }
+}
+
+#second-row-text {
+  padding-top: 30px !important;
+  font-size: 14px !important;
+  border-right: 2px solid #080808 !important;
+}
+
+/* ================================
+   INNER HEADER TABLES
+================================ */
+.inner-header-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  color: #000;
+  text-align: left;
+
+  td {
+    padding: 6px 10px;
+    vertical-align: middle;
+  }
+
+  tr td:first-child {
+    font-weight: 600;
+    width: 60%;
+  }
+}
+
+.text-center {
+  text-align: center;
+}
+
+.fw-bold {
+  font-weight: 700;
+}
+
+/* ================================
+   RESEARCH PROPOSAL DETAILS TABLE
+================================ */
+.research-proposal-details-table {
+  width: 130%;
+  border-collapse: collapse;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  color: #000000;
+  margin-top: 10px;
+  table-layout: fixed;
+  border-radius: 0px !important;
+
+  th {
+    text-align: left;
+    width: 100px;
+    padding: 6px 12px;
+    font-weight: 600;
+    vertical-align: top;
+    color: #000000;
+  }
+
+  th,
+  td {
+    border: 2px solid #080808;
+    padding: 8px 12px;
+    vertical-align: top;
+    word-break: break-word;
+  }
+
+  th:first-child,
+  td:first-child {
+    width: 150px;
+    min-width: 100px;
+  }
+
+  td {
+    padding: 6px 12px;
+  }
+}
+
+/* ================================
+   RATING LEGEND
+================================ */
+.rating-legend-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-family: "Poppins", sans-serif;
+  margin-top: 10px;
+  width: 130%;
+
+  p {
+    margin: 0 0 5px 0;
+    font-weight: 600;
+  }
+
+  .rating-legend {
+    list-style: none;
+    padding-left: 50px;
+    margin: 0;
+
+    li {
+      text-align: left;
+      font-size: 14px;
+      margin-bottom: 3px;
+    }
+  }
+}
+
+/* ================================
+   RATING TABLE
+================================ */
+.rating-table {
+  width: 130%;
+  border-collapse: collapse;
+  font-family: "Poppins", sans-serif;
+  color: #000;
+  margin-top: 10px;
+  table-layout: fixed;
+  border-radius: 0px !important;
+  border: 2px solid #080808;
+  font-size: 14px;
+
+  th {
+    padding-top: 15px !important;
+    padding-bottom: 15px !important;
+    background-color: var(--tup-red);
+    color: white;
+    border-left: 2px solid #080808 !important;
+    border-bottom: 2px solid #080808 !important;
+  }
+
+  td {
+    padding: 10px 15px !important;
+    border-left: 2px solid #080808 !important;
+    border-bottom: 2px solid #080808 !important;
+  }
+
+  .text-end {
+    text-align: right !important;
+  }
+
+  :nth-child(2) {
+    width: 20% !important;
+  }
+
+  td:nth-child(2) {
+    background-color: rgb(206, 205, 205);
+  }
+
+  #average-rating,
+  #final-evaluation {
+    background-color: rgb(250, 250, 250);
+  }
+
+  select {
+    width: 100%;
+    padding: 6px;
+    color: black;
+    background-color: rgb(206, 205, 205);
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    text-align: center !important;
+    text-align-last: center !important;
+
+    &:focus {
+      outline: none;
+    }
+  }
+
+  option {
+    text-align: center !important;
+  }
+}
+
+/* ================================
+   FINAL EVALUATION TABLE
+================================ */
+.interpretation-table {
+  width: 130%;
+  border-collapse: collapse;
+  font-family: "Poppins", sans-serif;
+  color: #000;
+  margin-top: 10px;
+  table-layout: fixed;
+  border-radius: 0px !important;
+  font-size: 13px;
+
+  :first-child {
+    width: 100% !important;
+  }
+  .panelist-comment-box {
+    width: 97% !important;
+    min-height: 100px;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+    font-family: "Poppins", sans-serif;
+  }
+
+  th,
+  td {
+    border: 2px solid #080808;
+    padding: 8px 12px;
+    vertical-align: top;
+    word-break: break-word;
+  }
+}
+
+
+/* ============================================
+   RESPONSIVE FOR PANELIST RATING (((((
+============================================ */
+
+@media screen and (min-width: 1288px) and (max-width: 1900px) {
+  .rating-form-container {
+    padding: 20px;
+  }
+
+  .rating-form-container .rating-form-inner {
+    padding: 20px;
+    max-width: 100%;
+  }
+
+  .rating-form-container .rating-form-inner .header-logo img {
+    max-width: 120px;
+    margin-top: 15px;
+  }
+
+  .form-heading {
+    font-size: 20px;
+    margin-top: -25px;
+  }
+
+  .header-table,
+  .research-proposal-details-table,
+  .rating-table,
+  .interpretation-table,
+  .rating-legend-container {
+    width: 100% !important;
+  }
+
+  .header-info {
+    padding: 5px 10px;
+  }
+
+  .header-info h3 {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+
+  .header-info p {
+    font-size: 11px;
+  }
+
+  .rating-table {
+    font-size: 13px;
+  }
+
+  .rating-table th {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+  }
+
+  .rating-table td {
+    padding: 8px 10px !important;
+  }
+
+  .rating-table select {
+    font-size: 12px;
+    padding: 4px;
+  }
+
+  .interpretation-table .panelist-comment-box {
+    width: 95% !important;
+  }
+
+  #panelist-back {
+    top: 1%;
+    left: 1%;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+  }
+}

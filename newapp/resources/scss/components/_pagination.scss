@@ -1,0 +1,118 @@
+// Unified styles for pagination controls
+.pagination {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.guest-pagination {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.guest-pagination .guest-pagination-btn,
+.guest-pagination a,
+.guest-pagination span {
+    --bg: var(--tup-red, #d32f2f);
+    --bg-hover: var(--hover-dark-red, #b71c1c);
+
+    display: inline-block;
+    min-width: 38px;
+    text-align: center;
+    background: var(--bg);
+    color: #fff;
+    border: 0;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    text-decoration: none;
+    transition: background 0.12s ease, transform 0.06s ease, opacity 0.12s ease;
+}
+
+// Support both our JS-created `.pagination-btn` and legacy anchors/spans inside list items
+.pagination .pagination-btn,
+.pagination a,
+.pagination span {
+    --bg: var(--tup-red, #d32f2f);
+    --bg-hover: var(--hover-dark-red, #b71c1c);
+
+    display: inline-block;
+    min-width: 38px;
+    text-align: center;
+    background: var(--bg);
+    color: #fff;
+    border: 0;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    text-decoration: none;
+    transition: background 0.12s ease, transform 0.06s ease, opacity 0.12s ease;
+}
+
+.pagination .pagination-btn:hover,
+.pagination a:hover,
+.pagination span:hover {
+    background: var(--bg-hover);
+    transform: translateY(-1px);
+}
+
+.pagination .pagination-btn.active,
+.pagination li.active span,
+.pagination a.active {
+    background: #424242;
+}
+
+.pagination .pagination-btn.disabled,
+.pagination a.disabled,
+.pagination a[aria-disabled="true"],
+.pagination span.disabled {
+    opacity: 0.55;
+    cursor: default;
+    background: #e0e0e0;
+    color: #6b6b6b;
+    transform: none;
+}
+
+.pagination .pagination-btn:focus,
+.pagination a:focus,
+.pagination span:focus {
+    outline: 3px solid rgba(0,0,0,0.06);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+// Smaller / compact variant if needed
+.pagination.compact .pagination-btn,
+.pagination.compact a,
+.pagination.compact span {
+    padding: 4px 8px;
+    font-size: 13px;
+    border-radius: 4px;
+    min-width: 32px;
+}
+
+// Responsive: reduce padding on narrow screens
+@media (max-width: 480px) {
+    .pagination .pagination-btn,
+    .pagination a,
+    .pagination span {
+        padding: 4px 8px;
+        font-size: 13px;
+        min-width: 30px;
+    }
+}
+
+// Helper spacing for page-number lists rendered as <li>
+.pagination li { list-style: none; }

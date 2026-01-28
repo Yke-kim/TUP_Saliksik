@@ -1,0 +1,555 @@
+/* -----------------------------
+   CREATE BANNER CONTAINER
+----------------------------- */
+#create-banner-container {
+    width: 50%; /* Changed from 40% for better desktop view */
+    max-width: 800px;
+    margin: 50px auto !important; /* Center the container */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+#call-for-proposal-p {
+    margin-top: 10px !important;
+}
+
+
+/* -----------------------------
+   FORM INPUT BOXES
+----------------------------- */
+.proposal-box-update-call-to-proposals {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    width: 90%; /* Ensure container takes full width */
+
+    .call-for-proposal-p {
+        font-weight: 600;
+        font-family: 'Poppins', sans-serif;
+        margin-bottom: 8px;
+        margin-top: 0;
+        font-size: 0.9rem !important;
+    }
+
+    /* FIX: Changed fixed 609px to 100% */
+    input[type="text"],
+    input[type="date"] {
+        width: 100%; 
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        font-family: 'Poppins', sans-serif;
+        font-size: 0.95rem;
+        box-sizing: border-box; /* Critical: prevents padding from causing overflow */
+    }
+}
+
+/* -----------------------------
+   START DATE + DEADLINE SIDE BY SIDE
+----------------------------- */
+.proposal-dates-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; /* FIX: Removed negative gap */
+    margin-bottom: 20px;
+    margin-top: 10px;
+    width: 100%;
+
+    .proposal-box-update-call-to-proposals {
+        flex: 1; /* Both take equal space */
+        width: auto; /* Reset width */
+    }
+
+    /* FIX: Changed fixed 300px to 100% */
+    input[type="date"] {
+        width: 100%; 
+        padding: 12px 14px;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        font-family: 'Poppins', sans-serif;
+        font-size: 0.95rem;
+        box-sizing: border-box;
+    }
+
+    #deadline-date {
+        margin-left: 0; /* Removed explicit margin, flex gap handles spacing */
+    }
+}
+/* -----------------------------
+   ANNOUNCEMENT IMAGES FOR BANNER
+----------------------------- */
+
+/* FIX: Changed 120% to 100% */
+#announcement-images-input-call-for-proposal {
+    width: 100%;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+.announcement-upload-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 90%;
+
+    .call-for-proposal-p {
+        font-weight: 600;
+        font-family: 'Poppins', sans-serif;
+        margin-bottom: 10px;
+        margin-top: 0;
+        font-size: 0.9rem;
+    }
+
+    #announcement-images-input-call-for-proposal {
+        input[type="file"] {
+            width: 100%; 
+            padding: 9px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            background-color: #fff;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.95rem;
+            box-sizing: border-box;
+        }
+    }
+}
+
+/* -----------------------------
+   BUTTON ROW
+----------------------------- */
+.button-row {
+    display: flex;
+    justify-content: center; /* Center buttons */
+    gap: 15px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/*  NEW: Proper vertical alignment for Announcement Upload Row */
+.announcement-upload-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    .call-for-proposal-p {
+        font-weight: 600;
+        font-family: 'Poppins', sans-serif;
+        margin-bottom: 0px;
+        margin-top: -20px;
+        font-size: 0.9rem;
+    }
+
+    #call-for-proposal-title {
+    width: 100%;
+    }
+
+    #announcement-images-input-call-for-proposal {
+        width: 100%;
+
+        input[type="file"] {
+            width: 100%;
+            padding: 9px;
+            margin-left: 0px;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            background-color: #fff;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.95rem;
+        }
+    }
+    #banner-announcement-images-input {
+        width: 100%;
+
+        input[type="file"] {
+            width: 100%;
+            padding: 10px;
+            margin-left: 0px;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            background-color: #fff;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.95rem;
+        }
+    }
+}
+
+.proposal-file-box {
+
+    .proposal-file-box-input {
+        width: 80%;
+        padding: 10px;
+        margin-top: -220px;
+        margin-left: 0px;
+
+        input[type="file"] {
+            width: 100% !important;
+            margin-left: -10px !important;
+            margin-top: -10px !important;
+            margin-bottom: -10px !important;
+            border: 1px solid var(--text-input) !important;
+            border-radius: 8px !important;
+            background-color: #fff !important;
+            cursor: pointer !important;
+            font-family: 'Poppins', sans-serif !important;
+            font-size: 0.95rem !important;
+        }
+    }
+
+    .current-file-box {
+        width: 81.3%;
+        margin-top: -210px !important;
+        padding: 5px;
+        margin-left: 0px;
+        margin-bottom: 230px;
+        font-size: 0.9rem;
+        color: #333;
+        background-color: white !important;
+        border: 1px solid var(--text-input) !important;
+        border-radius: 8px;
+        text-align: left;
+        padding-left: 20px;
+    }
+
+}
+
+
+/* -----------------------------
+   CANCEL BUTTON
+----------------------------- */
+.cancel-button {
+    border-radius: 40px !important;
+    color: var(--tup-red) !important;
+    background-color: white;
+    border: 2px solid var(--tup-red);
+    padding: 8px 60px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.15);
+
+    &:hover {
+        background-color: var(--tup-red);
+        color: white !important;
+    }
+}
+
+.button-row {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* -----------------------------
+   Call for Proposal Container
+----------------------------- */
+
+.container {
+    background-color: var(--off-white) !important;
+}
+
+/* -----------------------------
+   Image Link for Banner Announcement
+----------------------------- */
+
+#link {
+    width: 100%;
+}
+
+.banner-announcement-title {
+    font-size: 2.2rem;
+}
+
+// IMAGE ANNOUNCEMENTS PREVIEW
+
+.image-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.announcement-images {
+  width: 48%;
+  margin: 1%;
+  padding: 10px;
+  box-shadow: 0 10px 14px rgba(0, 10, 0, 0.1);
+  border-radius: 8px;
+  border: 1px solid rgb(202, 195, 195);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+    &:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+  .announcement-image {
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      display: block;
+    }
+  }
+
+  p {
+    margin-top: 12px;
+    word-wrap: break-word;
+
+    a {
+      color: #007bff;
+      text-decoration: none;
+      
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.delete-form {
+  margin-top: -20px;
+  text-align: right;
+  margin-bottom: 10px;
+
+  .delete-btn {
+    font-family: 'Poppins' sans-serif;
+    background-color: var(--tup-red);
+    color: white;
+    border: none;
+    padding: 4px 10px !important;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background-color: var(--hover-dark-red);
+    }
+  }
+}
+
+/* ----------------------------------------------
+   THEMATIC AREA UPDATE
+---------------------------------------------- */
+
+@media (max-width: 1200px) {
+    #thematic-area-container {
+        max-width: 85% !important;
+    }
+
+}
+
+
+
+/* ----------------------------------------------
+   WEBSITE RESPONSIVENESS FOR CALL FOR PROPOSALS AnD FOR BANNER ANNOUNCEMENTS
+---------------------------------------------- */
+
+@media (max-width: 1000px) {
+    // CALL FOR PROPOSAL UPDATE/INSERT IMAGE
+    #create-banner-container {
+        min-width: 70% !important;
+        
+        h1 {
+            font-size: 1.4em;
+            margin-bottom: 30px;
+        }
+        
+        .call-for-proposal-p,
+        .image-link-p {
+            font-size: .8em !important;
+        }
+    }
+}
+
+
+@media (max-width: 899px) {
+
+    // CALL FOR PROPOSAL
+    #call-for-proposal-container {
+        margin-bottom: 20px;
+        max-width: 80% !important;
+        
+        h1 {
+            font-size: 30px !important;
+        }
+
+        h2 {
+            font-size: 25px !important;
+        }
+
+        button {
+            max-width: 150px !important;
+            font-size: .8em;
+            margin-left: 0px !important;
+        }
+
+        p {
+            font-size: .7em;
+        }
+    }
+
+    // CALL FOR PROPOSAL UPDATE/INSERT IMAGE
+    #create-banner-container {
+        width: 85% !important;
+
+        h1 {
+            font-size: 1.4em;
+        }
+        
+        .call-for-proposal-p,
+        .image-link-p {
+            font-size: .8em !important;
+        }
+
+        input {
+            max-width: 100%;
+        }
+
+        button {
+            max-width: 20% !important;
+            font-size: .8em;
+            margin-right: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+    }
+
+    #thematic-area-container {
+        max-width: 85% !important;
+    }
+
+
+
+    // BANNER ANNOUNCEMENT
+    #banner-announcement-container {
+        margin-top: 20px !important;
+        max-width: 80% !important;
+
+                
+        h1 {
+            font-size: 30px !important;
+        }
+
+        button {
+            max-width: 150px !important;
+            font-size: .8em;
+            margin-left: 0px !important;
+        }
+
+        p {
+            font-size: .7em;
+        }
+    }
+}
+
+
+/*  Responsive stacking for smaller screens */
+@media (max-width: 768px) {
+    .proposal-dates-row {
+        flex-direction: column;
+        gap: 0px;
+
+        .proposal-box-update-call-to-proposals {
+            width: 100%;
+        }
+
+        input[type="date"] {
+            width: 100%; /* full width on mobile */
+        }
+    }
+
+    #thematic-area-container {
+        max-width: 80% !important;
+    }
+}
+
+
+
+@media (max-width: 501px) {
+
+    // CALL FOR PROPOSAL
+    #call-for-proposal-container {
+        margin-bottom: 20px;
+        max-width: 80% !important;
+        
+        h1 {
+            font-size: 20px !important;
+        }
+
+        h2 {
+            font-size: 15px !important;
+        }
+
+        button {
+            max-width: 150px !important;
+            font-size: .5em;
+            margin-left: 0px !important;
+        }
+
+        p {
+            font-size: .5em;
+        }
+    }
+
+    #thematic-area-container {
+        max-width: 75% !important;
+    }
+
+    #create-banner-container {
+        width: 90% !important; /* Full width minus padding on mobile */
+        padding: 15px;
+
+        h1 {
+            font-size: 1.4em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+    }
+
+    // BANNER ANNOUNCEMENT
+    #banner-announcement-container {
+        margin-top: 30px !important;
+        max-width: 75% !important;
+        margin-bottom: 30px;
+
+                
+        h1 {
+            font-size: 15px !important;
+        }
+
+        button {
+            max-width: 150px !important;
+            font-size: .7em;
+            margin-left: 0px !important;
+        }
+
+        p {
+            font-size: .5em;
+        }
+    }
+
+    .proposal-dates-row {
+        flex-direction: column;
+        
+        .proposal-box-update-call-to-proposals {
+            width: 100%;
+        }
+    }
+
+}

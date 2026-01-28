@@ -1,0 +1,107 @@
+// Styles for the Help/Info page.
+.help-header {
+    background: var(--tup-red);
+    ;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+
+    h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+}
+
+.search-box {
+    justify-content: center;
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+    input {
+        flex: 1;
+        padding: 12px;
+        border: none;
+        outline: none;
+        font-size: 14px;
+    }
+
+    button {
+        background: transparent;
+        border: none;
+        padding: 0 15px;
+        cursor: pointer;
+        color: #0077c2;
+        font-size: 16px;
+    }
+}
+
+.help-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    width: min(1200px, 92vw);
+    margin: 40px auto;
+    padding: 0 8px;
+}
+
+.help-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 180px;
+    border: 2px solid var(--tup-red);
+    border-radius: 12px;
+    background: #fff;
+    text-decoration: none;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+
+    i {
+        font-size: 40px;
+        color: var(--tup-red);
+        ;
+        margin-bottom: 15px;
+    }
+
+    h3 {
+        font-size: 16px;
+        font-weight: 600;
+        color: #000000;
+    }
+
+    &:hover {
+        background: var(--tup-red);
+        ;
+        color: white;
+
+        i {
+            color: white;
+        }
+    }
+}
+
+#help-support {
+    margin-top: -30px;
+    margin-bottom: 0px;
+}
+
+
+.help-footer {
+    background: var(--tup-red);
+    ;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
+
+@media (max-width: 600) {
+    .search-box {
+        margin-top: 100px !important;
+    }
+}

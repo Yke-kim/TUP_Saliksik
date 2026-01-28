@@ -1,0 +1,265 @@
+.card {
+    background: #fff;
+    padding: 25px;
+    width: 75%;
+    border-radius: 12px;
+    margin: 0px auto;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.unlogged-recent-studies {
+    margin-bottom: 2vh !important;
+}
+
+.card-title {
+    margin-top: -10px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+#reset-password-card {
+    margin-top: 80px;
+}
+
+#profile-card {
+    margin-top: 30px;
+}
+
+#proposal-template-card {
+    width: 75;
+
+    h1 {
+        font-size: 4.5vh;
+    }
+}
+
+.box-item,
+.box-item-logged,
+.box-item-button {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 200px;
+    transition: box-shadow 0.2s, transform 0.2s;
+    cursor: pointer;
+
+    &:hover {
+        box-shadow: 0 8px 24px rgba(196, 31, 59, 0.18);
+        transform: translateY(-6px) scale(1.04);
+    }
+
+    i {
+        font-size: 4rem;
+        color: var(--tup-red);
+        margin-bottom: 18px;
+    }
+
+    div {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 1.12rem;
+        font-weight: 600;
+        color: #222;
+        text-align: center;
+    }
+}
+
+.box-item-button {
+    border: 2px solid var(--tup-red);
+    padding: 15px;
+}
+
+@media (max-width: 1440px) { 
+    .card {
+        width: 75%;
+    }
+}
+
+@media (max-width: 1366px) { 
+    .card {
+        width: 80%;
+    }
+}
+
+@media (max-width: 1280px) { 
+    .card {
+        width: 85%;
+    }
+    
+    #call-for-proposal-container {
+        margin-top: 20px !important;
+        width: 80% !important;
+    }
+}
+
+@media (max-width: 1024px) { 
+    .card {
+        width: 90%;
+        padding: 20px;
+
+        h1 {
+            font-size: 3rem !important;
+        }
+    }
+
+    #proposal-template-card {
+        width: 75% !important;
+    }
+}
+
+@media (max-width: 992px) { 
+    .card {
+        width: 95%;
+    }
+
+    .box-item,
+    .box-item-logged,
+    .box-item-button {
+        min-width: 160px;
+        i { font-size: 3.5rem; }
+        div { font-size: 1rem; }
+    }
+}
+
+@media (max-width: 899px) {
+    #pending-verification-card {
+        margin-top: 30px !important;
+    }
+
+    .card {
+        margin-top: 15px !important;
+    }
+}
+
+@media (max-width: 768px) { 
+    .card {
+        width: 96%;
+        margin-bottom: 20px;
+        padding: 15px;
+    }
+
+    #reset-password-card {
+        margin-top: 50px;
+    }
+
+    #profile-card {
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 600px) { 
+    .card {
+        width: 80% !important;
+        border-radius: 0;
+        box-shadow: none;
+        border-bottom: 1px solid #eee;
+
+        h1 {
+            font-size: 3vh !important;
+            margin-bottom: 25px !important;
+        }
+    }
+
+    #profile-card {
+        margin-top: 30px !important;
+        margin-bottom: 0px;
+    }
+
+    .box-item,
+    .box-item-logged,
+    .box-item-button {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 15px;
+        padding: 15px;
+        min-height: auto;
+        
+        i {
+            font-size: 2rem;
+            margin-bottom: 0;
+        }
+        
+        div {
+            text-align: left;
+        }
+        
+        &:hover {
+            transform: none;
+        }
+    }
+}
+
+@media (max-width: 500px) {
+    .unlogged-recent-studies {
+        max-width: 90% !important;
+        margin-top: 0px !important;
+        max-height: 100% !important;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .card {
+        h1 {
+            font-size: 4vh !important;
+        }
+    }
+
+    .header-row {
+        display: flex !important;
+        flex-direction: column !important; /* Stacks H1 and Buttons */
+        align-items: center !important;    /* Centers them */
+        gap: 15px;                         /* Adds space between title and buttons */
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    #call-for-proposal-container {
+        margin-top: 20px !important;
+        width: 70% !important;
+
+        
+        #call-for-proposal-update-btn {
+            padding: 10px 5px;
+            font-size: 11px;
+            
+            display: flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+            flex-direction: row !important;
+            width: 100%;
+        }
+
+        p {
+            font-size: 11px !important;
+        }
+    }
+}
+
+@media (max-width: 414px) { 
+    .card-title {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 375px) { 
+    .box-item div,
+    .box-item-logged div,
+    .box-item-button div {
+        font-size: 0.9rem;
+    }
+    
+    .card {
+        padding: 15px 10px;
+    }
+}
+
+@media (max-width: 320px) { 
+    .card {
+        padding: 10px;
+    }
+}

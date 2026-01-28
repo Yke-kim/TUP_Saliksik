@@ -1,0 +1,50 @@
+// 0. Base styles (variables, resets, typography)
+@use 'base/variables';
+@use 'base/reset';
+@use 'base/typography';
+
+// 1. Layout styles (header, nav, footer, breadcrumbs)
+@use 'layout/header';
+@use 'layout/navigation';
+@use 'layout/footer';
+@use 'layout/breadcrumbs';
+
+// 2. Reusable components (buttons, forms, cards, etc.)
+@use 'components/alerts';
+@use 'components/buttons';
+@use 'components/cards';
+@use 'components/forms';
+@use 'components/modal';
+@use 'components/notifications';
+@use 'components/pagination';
+@use 'components/slideshow';
+@use 'components/tables';
+@use 'components/upload-box';
+@use 'components/checkbox';
+@use 'components/note';
+@use 'components/roadmap';
+@use 'components/account-popup';
+
+// 3. Page-specific styles
+@use 'pages/account';
+@use 'pages/auth';
+@use 'pages/help';
+@use 'pages/home';
+@use 'pages/proposal';
+@use 'pages/urds-dashboard';
+@use 'pages/verify';
+@use 'pages/form-banner';
+@use 'pages/panelist-rating';
+@use 'pages/form-details-panelist';
+@use 'pages/management';
+@use 'pages/reports';
+@use 'pages/coordinator-dashboard';
+@use 'pages/research-update';
+@use 'pages/reset-password';
+
+// TUPSaliksik 2025 Created by
+  // Angeles, Anakin A.
+  // Enriquez, Jeremiah A.
+  // Monje, Mikeky N.
+  // Pamen, John Michael
+  // Pedraza, Jhun S.

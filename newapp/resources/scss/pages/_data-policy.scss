@@ -1,0 +1,73 @@
+// Color Variable
+:root {
+    --tup-primary-color: #1b2945;
+    --tup-secondary-color: #333;
+}
+
+.privacy-policy-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.policy-heading-primary {
+    color: var(--tup-primary-color);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.policy-heading-secondary {
+    color: var(--tup-secondary-color);
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 1.5em;
+}
+
+.policy-effective-date {
+    text-align: left; 
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.policy-intro, .policy-content {
+    font-size: 1.1em;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 15px;
+    
+}
+
+.policy-divider {
+    margin: 40px 0;
+}
+
+.policy-heading-tertiary {
+    color: var(--tup-primary-color);
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.policy-heading-quaternary {
+    color: var(--tup-secondary-color);
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.policy-list {
+    margin-left: 20px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.contact-blockquote {
+    border-left: 5px solid var(--tup-primary-color);
+    padding-left: 15px;
+    margin: 20px 0;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.contact-blockquote p {
+    margin: 5px 0;
+}

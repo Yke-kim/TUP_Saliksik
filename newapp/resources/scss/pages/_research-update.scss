@@ -1,0 +1,146 @@
+.proposal-box1 {
+    background-color: #eeeeee;
+    border-left: 4px solid #c41f3b;
+    padding: 1rem;
+    border-radius: 4px;
+    color: #666767;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
+$tup-red:  #c41f3b;
+.mp-btn {
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mp-btn-ghost {
+    background-color: #ffffff;
+    color: #555555;
+    border-color: #e0e0e0;
+
+    i {
+        color: #777; // Grey icon
+    }
+
+}
+
+.mp-btn.active1 { 
+    background-color: $tup-red !important;
+    color: #ffffff !important;
+    border-color: $tup-red !important;
+    box-shadow: 0 4px 10px rgba(192, 0, 0, 0.25);
+    i {
+        color: #ffffff !important; // White icon
+    }
+
+}
+
+.btn-submit-action {
+    padding: 12px 30px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+    background-color: #888; 
+    color: white;
+    cursor: not-allowed;
+    box-shadow: none;
+
+    
+    &.active-green {
+        background-color: #28a745 !important; /* Green */
+        color: white !important;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #106123 !important;/* Darker Green */
+
+        }
+    }
+}
+/* --- File Input Group Wrapper --- */
+.mb-3 {
+    display: block;       /* Ensures items stack vertically */
+    width: 100%;
+    margin-bottom: 1.5rem;
+    text-align: left;     /* Aligns content to the left */
+}
+
+/* --- 1. The Label (Text above the box) --- */
+.fw-bold1 {
+    display: block;       /* Forces label to own line */
+    width: 100%;
+    font-weight: 700;     /* Bold */
+    font-size: 0.95rem;
+    color: #333;          /* Dark text */
+    margin-bottom: 8px;   /* Space between label and box */
+    background-color: transparent !important; /* Remove any red background */
+    padding: 0;
+}
+
+/* --- 2. The Input Box (Container) --- */
+.ru-file-upload-box {
+    display: flex;
+    align-items: center;  /* Center items vertically inside box */
+    width: 50%;
+    background-color: #fff;
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 8px;     /* Rounded corners */
+    padding: 8px 10px;      /* Inner spacing */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* Subtle shadow like reference */
+    transition: border-color 0.2s;
+    
+
+    &:hover {
+        border-color: #a71d2a; /* Red border on hover */
+        transform: translateY(-5px) scale(1.00);
+    }
+}
+
+/* --- 3. The "Choose File" Button --- */
+/* --- 3. The "Choose File" Button (Smaller Version) --- */
+.ru-choose-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c41f3b;
+    color: white;
+    border-radius: 4px; 
+    font-size: 11px; 
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    padding: 6px 12px;
+    margin-right: 10px; 
+
+    &:hover {
+        background-color: #a71d2a; 
+    }
+}
+
+.ru-file-name {
+    font-size: 0.95rem;
+    color: #222;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ru-file-input-hidden {
+    display: none;
+}

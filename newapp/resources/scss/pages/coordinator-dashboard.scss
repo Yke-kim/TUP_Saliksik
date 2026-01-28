@@ -1,0 +1,278 @@
+// Styles for the URDS Dashboard page.
+.coordinator-container-1,
+.coordinator-container-2,
+.coordinator-container-3 {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.coordinator-box1,
+.coordinator-box2,
+.coordinator-box3 {
+    display: flex;
+    justify-content: center; /* Centers content horizontally */
+    align-items: center;     /* Centers content vertically */
+    position: relative;
+    background: #fff;
+    border-radius: 18px;
+    padding: 50px 60px;
+    flex-direction: row;
+    gap: 20px;
+    transition: box-shadow 0.2s, transform 0.2s;
+    cursor: pointer;
+    flex: 1 1 300px;
+    
+    /* ADD THIS: Ensures all text inside is centered by default */
+    text-align: center;
+}
+
+.coordinator-box1,
+.coordinator-box2 {
+    box-shadow: 0 4px 16px rgba(219, 10, 10, 0.08);
+    max-width: 120px;
+    height: 10px;
+
+    &:hover {
+        background-color: var(--tup-red);
+        color: white;
+
+        .coordinator-box1-text {
+            color: rgb(241, 241, 241) !important; 
+        }
+
+        .coordinator-sub-count {
+            background-color: white !important;
+            color: black !important;
+        }
+    }
+}
+
+#facultyUserChart {
+    padding: 20px;
+}
+
+
+.coordinator-box3 {
+    max-width: 700px;
+    height: 400px;
+}
+
+.coordinator-box1:hover {
+    box-shadow: 0 8px 24px rgba(196, 31, 59, 0.18);
+    transform: translateY(-6px) scale(1.04);
+}
+
+.coordinator-box1 div {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+.coordinator-box1-text {
+    font-weight: 400;
+}
+
+.coordinator-title-analytics {
+    position: absolute;
+    top: 20px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+.coordinator-box-title {
+    /* CHANGED: Removed absolute, bottom, left */
+    position: relative; 
+    
+    font-family: "Poppins", sans-serif;
+    font-size: 0.9rem; /* Slightly adjusted for better center balance */
+    font-weight: 600;
+    
+    /* CHANGED: Center the text itself */
+    text-align: center; 
+    width: 100%;
+    margin: 0;
+}
+
+.coordinator-sub-count {
+    position: absolute; /* Keeps it independent of the centered text */
+    top: -10px;          /* Adjusted slightly for better look */
+    right: -10px;        /* Adjusted slightly for better look */
+    font-size: 1rem;
+    padding: 4px 11px;
+    border-radius: 999px;
+    z-index: 10;
+    font-weight: bold;
+    background-color: var(--tup-red);
+    color: white;
+}
+
+.welcome1 {
+    color: var(--tup-red);
+    font-weight: bolder;
+    font-size: 1.2rem;
+    font-family: "Poppins", sans-serif;
+    margin-left: 100px;
+    margin-top: 30px;    
+}
+
+.call-for-proposal-p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.research-c-p {
+    font-size: 1.5em;
+    margin: 0 auto;
+    margin-top: -8px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+
+#panelist-dashboard {
+    width: 100%;
+}
+
+#call-for-proposals,
+#banner-announcement {
+    flex: none !important;
+    width: 100%;
+}
+
+#call-for-proposals {
+    max-width: 705px;
+    display: flex;
+    gap: 120px;
+}
+
+#banner-announcement {
+    max-width: 412px;
+}
+
+.panelist-text {
+    font-family: "Poppins", sans-serif;
+    font-size: .9rem;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.3;
+    word-break: break-word;
+    width: 100%; /* Ensure it takes space to center properly */
+}
+
+@media (max-width: 1701px) {
+
+
+    .coordinator-box1,
+    .coordinator-box2 {
+        max-width: 300px !important;
+        height: 20px;
+    }
+
+    .coordinator-box3 {
+        max-width: 535px;
+    }
+}
+
+@media (max-width: 1400px) {
+
+    .coordinator-box1,
+    .coordinator-box2 {
+        max-width: 400px !important;
+        height: 20px;
+        margin-bottom: -30px;
+    }
+
+    .coordinator-box3 {
+        margin-top: 30px;
+        max-width: 400px;
+    }
+
+}
+
+@media (max-width: 1100px) {
+    .welcome {
+        margin-top: 10px;
+    }
+
+    .coordinator-box1 {
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 100px;
+        max-height: 20px;
+        padding: 50px 60px;
+        text-align: center;
+        gap: 10px;
+    }
+
+    #call-for-proposals,
+    #banner-announcement {
+        flex: 1 1 200px;
+        max-width: 200px;
+        width: 100%;
+        max-height: 20px;
+        padding: 30px 40px;
+    }
+
+    #panelist-accounts {
+        margin-bottom: 30px;
+    }
+
+    .coordinator-box3 {
+        max-width: 34%;
+        height: auto;
+        padding: 30px 40px;
+    }
+
+    #call-for-proposals {
+        gap: 10px;
+        font-size: .6rem;
+    }
+
+    .btn-update {
+        padding: 6px 12px;
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 1100px) {
+    .coordinator-box3 {
+        min-width: 435px !important;
+        height: 400px;
+        margin-bottom: -60px;
+    }
+
+    
+    #coordinator-title-analytic {
+        margin-bottom: 20px !important;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .coordinator-box1,
+    .coordinator-box2 {
+        max-width: 220px !important;
+        height: 20px;
+        margin-bottom: -30px;
+    }
+
+    .coordinator-box3 {
+        min-width: 80% !important;
+        margin-bottom: -30px;
+        padding: 15px;
+
+    }
+
+    #coordinator-title-analytic {
+        margin-bottom: 20px !important;
+        margin-top: 0px;
+    }
+
+}
